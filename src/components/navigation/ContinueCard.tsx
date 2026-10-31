@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import CategoryIcon from "./CategoryIcon";
 import type { Exercise } from "../../content/types";
 import { ptBR } from "../../i18n/pt-BR";
 import LevelBadge from "./LevelBadge";
@@ -22,6 +23,7 @@ export default function ContinueCard({
       <div className={styles.details}>
         <p>{ptBR.continueHeading}</p>
         <h2>
+          <CategoryIcon category={story.category} />
           {story.title} <LevelBadge level={story.level} />
         </h2>
         <div className={styles.progressRow}>

@@ -1,4 +1,5 @@
 import { fireEvent, render, screen, within } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
 import { MemoryRouter, useLocation } from "react-router-dom";
 import { beforeEach, describe, expect, it } from "vitest";
 import HomePage from "./HomePage";
@@ -66,7 +67,9 @@ describe("HomePage", () => {
     );
 
     expect(screen.getAllByRole("link")).toHaveLength(30);
+    expect(screen.getAllByText("12 lacunas", { exact: false }).length).toBeGreaterThan(0);
     expect(screen.queryByText(/~\d+ min/)).not.toBeInTheDocument();
+    expect(screen.queryByText("Novo")).not.toBeInTheDocument();
   });
 
   it("filtra os exercícios do mundo real pelo slug compartilhável", () => {
@@ -113,5 +116,85 @@ describe("HomePage", () => {
       "Death Stranding",
     );
     expect(screen.getAllByText("2 de 14 lacunas")).toHaveLength(2);
+  });
+
+  it("não mostra a retomada sem respostas, mesmo com uma última história antiga", () => {
+    window.localStorage.setItem(
+      "english-reading-app:progress",
+      JSON.stringify({
+        completedExerciseIds: [],
+        answersByExercise: {},
+        lastExerciseId: "minecraft-a2",
+      }),
+    );
+
+    render(
+      <MemoryRouter>
+        <HomePage />
+      </MemoryRouter>,
+    );
+
+    expect(
+      screen.queryByRole("region", { name: "Em andamento" }),
+    ).not.toBeInTheDocument();
+  });
+
+  it("busca por tag e mantém a consulta na URL", () => {
+    render(
+      <MemoryRouter initialEntries={["/?q=Saúde"]}>
+        <HomePage />
+        <SearchSnapshot />
+      </MemoryRouter>,
+    );
+
+    expect(screen.getByLabelText("Buscar histórias")).toHaveValue("Saúde");
+    expect(screen.getAllByText("Saúde")).toHaveLength(3);
+    expect(screen.getByLabelText("Filtros na URL")).toHaveTextContent("?q=Saúde");
+    expect(screen.queryByRole("link", { name: /Minecraft/ })).not.toBeInTheDocument();
+  });
+
+  it("mantém filtros vazios clicáveis e permite limpar a combinação", () => {
+    render(
+      <MemoryRouter initialEntries={["/?nivel=A&q=sem-resultados"]}>
+        <HomePage />
+        <SearchSnapshot />
+      </MemoryRouter>,
+    );
+
+    const categoryButton = screen.getByRole("button", { name: /Jogos 0/ });
+    expect(categoryButton).toBeEnabled();
+    fireEvent.click(categoryButton);
+    expect(screen.getByText("Nenhuma história encontrada com esses filtros.")).toBeVisible();
+    fireEvent.click(screen.getByRole("button", { name: "Limpar filtros" }));
+    expect(screen.getByLabelText("Filtros na URL")).toBeEmptyDOMElement();
+    expect(screen.getAllByRole("link")).toHaveLength(30);
+  });
+
+  it("permite navegar e aplicar filtros pelo teclado", async () => {
+    const user = userEvent.setup();
+    render(
+      <MemoryRouter>
+        <HomePage />
+        <SearchSnapshot />
+      </MemoryRouter>,
+    );
+
+    const search = screen.getByRole("searchbox", { name: "Buscar histórias" });
+    search.focus();
+    await user.tab();
+
+    const allLevels = screen.getByRole("button", { name: "Todos 30" });
+    expect(allLevels).toHaveFocus();
+    await user.tab();
+    const beginnerFilter = screen.getByRole("button", {
+      name: /A1–A2 · iniciante/,
+    });
+    expect(beginnerFilter).toHaveFocus();
+    await user.keyboard("{Enter}");
+
+    expect(beginnerFilter).toHaveAttribute("aria-pressed", "true");
+    expect(screen.getByLabelText("Filtros na URL")).toHaveTextContent(
+      "?nivel=A",
+    );
   });
 });

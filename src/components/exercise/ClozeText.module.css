@@ -8,6 +8,7 @@
 .article p {
   margin: 0 0 24px;
   font-size: 1rem;
+  line-height: 1.8;
 }
 
 .article p:last-child {
@@ -18,14 +19,10 @@
   .article {
     padding: 15px;
   }
-
-  .article p {
-    font-size: 0.9375rem;
-  }
 }
 
-@media (min-width: 900px) {
+@media (min-width: 768px) {
   .article p {
-    font-size: 1.125rem;
+    font-size: 1.0625rem;
   }
 }

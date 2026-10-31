@@ -16,6 +16,14 @@
   margin: 0;
 }
 
+.score {
+  font-size: 1.125rem;
+}
+
+.completedAll {
+  font-size: 0.9375rem;
+}
+
 .actions {
   display: flex;
   flex-wrap: wrap;

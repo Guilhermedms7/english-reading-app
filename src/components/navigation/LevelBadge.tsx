@@ -11,7 +11,8 @@ export default function LevelBadge({
   level,
   completed = false,
 }: LevelBadgeProps) {
-  const className = `${styles.badge} ${completed ? styles.completed : ""}`;
+  const band = level.charAt(0).toLowerCase();
+  const className = `${styles.badge} ${styles[`level${band.toUpperCase()}`]} ${completed ? styles.completed : ""}`;
 
   return (
     <span className={className} aria-label={ptBR.levelLabel(level)}>

@@ -26,25 +26,51 @@ export default function Blank({
       ? styles.correct
       : status === "wrong"
         ? styles.wrong
-        : "";
+        : styles.empty;
 
   return (
     <>
-      <select
-        className={`${styles.select} ${statusClass}`}
-        aria-label={ptBR.blankLabel(number, total)}
-        aria-describedby={`blank-${id}-feedback`}
-        aria-invalid={status === "wrong"}
-        value={value}
-        onChange={(event) => onChange(id, event.target.value)}
-      >
-        <option value="">{ptBR.blankPlaceholder}</option>
-        {words.map((word) => (
-          <option key={word} value={word}>
-            {word}
-          </option>
-        ))}
-      </select>
+      <span className={`${styles.blank} ${statusClass}`}>
+        <span className={styles.number} aria-hidden="true">
+          {number}
+        </span>
+        <select
+          id={`blank-select-${id}`}
+          className={styles.select}
+          aria-label={ptBR.blankLabel(number, total)}
+          aria-describedby={`blank-${id}-feedback`}
+          aria-invalid={status === "wrong" ? true : undefined}
+          value={value}
+          onChange={(event) => onChange(id, event.target.value)}
+        >
+          <option value="">{ptBR.blankPlaceholder}</option>
+          {words.map((word) => (
+            <option key={word} value={word}>
+              {word}
+            </option>
+          ))}
+        </select>
+        {status !== "empty" && (
+          <svg
+            className={styles.statusIcon}
+            aria-hidden="true"
+            viewBox="0 0 16 16"
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          >
+            {status === "correct" ? (
+              <path d="m3 8 3.2 3.2L13 4.5" />
+            ) : (
+              <path d="m4 4 8 8m0-8-8 8" />
+            )}
+          </svg>
+        )}
+      </span>
       <span
         className={styles.visuallyHidden}
         id={`blank-${id}-feedback`}

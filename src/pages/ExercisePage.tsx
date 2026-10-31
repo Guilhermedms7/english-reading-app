@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
-import { Navigate, useParams } from "react-router-dom";
+import { Link, Navigate, useParams } from "react-router-dom";
 import { exercises } from "../content/exercises";
 import { migrateExerciseId } from "../content/exerciseIdMigrations";
 import { parseParagraph } from "../content/parseParagraph";
-import type { Exercise, Level } from "../content/types";
+import type { Exercise } from "../content/types";
 import ClozeText from "../components/exercise/ClozeText";
 import ExerciseProgress from "../components/exercise/ExerciseProgress";
 import SuccessBanner from "../components/exercise/SuccessBanner";
@@ -11,6 +11,7 @@ import WordBank from "../components/exercise/WordBank";
 import { useExercise, type ExerciseMode } from "../hooks/useExercise";
 import { useProgress } from "../hooks/useProgress";
 import { ptBR } from "../i18n/pt-BR";
+import { getHigherLevelStory, getNextStory } from "../lib/nextStory";
 import styles from "./ExercisePage.module.css";
 
 export default function ExercisePage() {
@@ -32,41 +33,25 @@ export default function ExercisePage() {
   return <ExerciseContent key={exercise.id} exercise={exercise} />;
 }
 
-function getNextStory(exercise: Exercise) {
-  const nextLevelOrder: Level[] = ["A1", "A2", "B1", "B2", "C1", "C2"];
-  const nextLevelStory = exercise.topicId
-    ? exercises
-        .filter(
-          (story) =>
-            story.topicId === exercise.topicId &&
-            nextLevelOrder.indexOf(story.level) >
-              nextLevelOrder.indexOf(exercise.level),
-        )
-        .sort(
-          (first, second) =>
-            nextLevelOrder.indexOf(first.level) -
-            nextLevelOrder.indexOf(second.level),
-        )[0]
-    : undefined;
-
-  if (nextLevelStory) {
-    return { ...nextLevelStory, isHigherLevel: true };
-  }
-
-  const currentIndex = exercises.findIndex(({ id }) => id === exercise.id);
-  const nextStory = exercises[(currentIndex + 1) % exercises.length];
-  return nextStory
-    ? { ...nextStory, isHigherLevel: false }
-    : undefined;
-}
-
 function ExerciseContent({ exercise }: { exercise: Exercise }) {
   const [mode, setMode] = useState<ExerciseMode>("practice");
+  const [missingAnswers, setMissingAnswers] = useState<number | null>(null);
+  const [homeHref] = useState(() => {
+    try {
+      const lastSearch = window.sessionStorage.getItem(
+        "english-reading-app:last-home-search",
+      );
+      return lastSearch ? `/?${lastSearch}` : "/";
+    } catch (error) {
+      console.warn("Não foi possível recuperar os filtros da home.", error);
+      return "/";
+    }
+  });
   const {
     answersByExercise,
+    completedExerciseIds,
     isCompleted,
     markCompleted,
-    markStarted,
     resetExercise,
     saveAnswers,
   } = useProgress();
@@ -79,7 +64,9 @@ function ExerciseContent({ exercise }: { exercise: Exercise }) {
     usedWords,
     answeredCount,
     correctCount,
+    resultCorrectCount,
     total,
+    errors,
     isComplete,
     checked,
     checkAnswers,
@@ -98,10 +85,6 @@ function ExerciseContent({ exercise }: { exercise: Exercise }) {
   );
 
   useEffect(() => {
-    markStarted(exercise.id);
-  }, [exercise.id, markStarted]);
-
-  useEffect(() => {
     saveAnswers(exercise.id, answers);
   }, [answers, exercise.id, saveAnswers]);
 
@@ -111,16 +94,64 @@ function ExerciseContent({ exercise }: { exercise: Exercise }) {
     }
   }, [exercise.id, isComplete, markCompleted]);
 
-  const nextStory = getNextStory(exercise);
-
   function restart() {
     reset();
     resetExercise(exercise.id);
+    setMissingAnswers(null);
   }
+
+  function confirmReset() {
+    if (window.confirm(ptBR.resetAnswersConfirmation)) {
+      restart();
+    }
+  }
+
+  function changeMode(nextMode: ExerciseMode) {
+    if (nextMode === mode) {
+      return;
+    }
+
+    if (
+      answeredCount > 0 &&
+      !window.confirm(ptBR.modeSwitchConfirmation)
+    ) {
+      return;
+    }
+
+    if (answeredCount > 0) {
+      restart();
+    }
+    setMode(nextMode);
+  }
+
+  function answerBlank(blankId: string, word: string) {
+    setAnswer(blankId, word);
+    setMissingAnswers(null);
+  }
+
+  function handleCheckAnswers() {
+    const firstEmptyBlank = blanks.find((blank) => !answers[blank.id]);
+    if (firstEmptyBlank) {
+      setMissingAnswers(total - answeredCount);
+      document
+        .getElementById(`blank-select-${firstEmptyBlank.id}`)
+        ?.focus();
+      return;
+    }
+
+    setMissingAnswers(null);
+    checkAnswers();
+  }
+
+  const nextStory = getNextStory(exercise, exercises, completedExerciseIds);
+  const higherLevelStory = getHigherLevelStory(exercise, exercises);
 
   return (
     <main className={styles.container} id="main-content" tabIndex={-1}>
       <header className={styles.header}>
+        <Link className={styles.backLink} to={homeHref}>
+          ← Histórias
+        </Link>
         <h1>{exercise.title}</h1>
         <p>
           <span className={styles.level}>{exercise.level}</span>
@@ -135,14 +166,14 @@ function ExerciseContent({ exercise }: { exercise: Exercise }) {
         <button
           type="button"
           aria-pressed={mode === "practice"}
-          onClick={() => setMode("practice")}
+          onClick={() => changeMode("practice")}
         >
           {ptBR.practiceMode}
         </button>
         <button
           type="button"
           aria-pressed={mode === "test"}
-          onClick={() => setMode("test")}
+          onClick={() => changeMode("test")}
         >
           {ptBR.testMode}
         </button>
@@ -152,7 +183,19 @@ function ExerciseContent({ exercise }: { exercise: Exercise }) {
           </span>
         )}
       </div>
-      <ExerciseProgress answered={answeredCount} total={total} />
+      {answeredCount > 0 && (
+        <div className={styles.resetActions}>
+          <button type="button" onClick={confirmReset}>
+            {ptBR.resetAnswers}
+          </button>
+        </div>
+      )}
+      <ExerciseProgress
+        answered={answeredCount}
+        correct={correctCount}
+        total={total}
+        mode={mode}
+      />
       <WordBank words={bank} usedWords={usedWords} />
       <ClozeText
         paragraphs={paragraphs}
@@ -160,19 +203,24 @@ function ExerciseContent({ exercise }: { exercise: Exercise }) {
         total={total}
         words={bank}
         answers={answers}
-        onAnswer={setAnswer}
+        onAnswer={answerBlank}
         statusOf={statusOf}
       />
       {mode === "test" && (
         <div className={styles.testActions}>
           {!isComplete && (
-            <button type="button" onClick={checkAnswers}>
+            <button type="button" onClick={handleCheckAnswers}>
               {checked ? ptBR.verifyAgain : ptBR.checkAnswers}
             </button>
           )}
           {checked && (
             <p role="status" aria-live="polite">
-              {ptBR.testResult(correctCount, total)}
+              {ptBR.testResult(resultCorrectCount, total)}
+            </p>
+          )}
+          {missingAnswers !== null && (
+            <p role="status" aria-live="polite">
+              {ptBR.missingAnswers(missingAnswers)}
             </p>
           )}
         </div>
@@ -180,6 +228,17 @@ function ExerciseContent({ exercise }: { exercise: Exercise }) {
       {isComplete && (
         <SuccessBanner
           nextStory={nextStory}
+          higherLevelStory={
+            higherLevelStory
+              ? { id: higherLevelStory.id, title: higherLevelStory.title }
+              : undefined
+          }
+          homeHref={homeHref}
+          score={
+            mode === "practice"
+              ? ptBR.practiceSuccess(correctCount, total, errors)
+              : ptBR.testSuccess(resultCorrectCount, total)
+          }
           onRestart={restart}
         />
       )}

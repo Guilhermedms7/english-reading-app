@@ -15,6 +15,12 @@ type AnswersState = {
   values: ExerciseAnswers;
 };
 
+type ReviewState = {
+  exerciseId: string;
+  mode: ExerciseMode;
+  answers: ExerciseAnswers | null;
+};
+
 export type ExerciseMode = "practice" | "test";
 
 export function useExercise(
@@ -54,33 +60,56 @@ export function useExercise(
     exerciseId: exercise.id,
     values: initialAnswers,
   });
-  const [checkState, setCheckState] = useState<{
-    mode: ExerciseMode;
-    checked: boolean;
-  }>({ mode, checked: false });
-  const checked = checkState.mode === mode && checkState.checked;
+  const [reviewState, setReviewState] = useState<ReviewState>({
+    exerciseId: exercise.id,
+    mode,
+    answers: null,
+  });
+  const [errors, setErrors] = useState(0);
+  const checked =
+    reviewState.exerciseId === exercise.id &&
+    reviewState.mode === mode &&
+    reviewState.answers !== null;
   const answers = state.exerciseId === exercise.id ? state.values : {};
+  const reviewedAnswers = checked ? reviewState.answers ?? {} : {};
   const usedWords = useMemo(
     () =>
-      mode === "test" && !checked
-        ? new Set<string>()
+      mode === "test"
+        ? new Set(Object.values(answers).filter(Boolean))
         : new Set(
             blanks
               .filter((blank) => answers[blank.id] === blank.answer)
               .map((blank) => blank.answer),
           ),
-    [answers, blanks, checked, mode],
+    [answers, blanks, mode],
   );
   const correctCount = blanks.filter(
     (blank) => answers[blank.id] === blank.answer,
   ).length;
+  const resultCorrectCount = checked
+    ? blanks.filter(
+        (blank) => reviewedAnswers[blank.id] === blank.answer,
+      ).length
+    : correctCount;
   const total = blanks.length;
   const answeredCount = blanks.filter((blank) => Boolean(answers[blank.id])).length;
+  const hasUnreviewedChanges =
+    checked &&
+    blanks.some(
+      (blank) => answers[blank.id] !== reviewedAnswers[blank.id],
+    );
   const isComplete =
-    total > 0 && correctCount === total && (mode === "practice" || checked);
+    total > 0 &&
+    correctCount === total &&
+    (mode === "practice" ||
+      (checked && !hasUnreviewedChanges && resultCorrectCount === total));
 
   function setAnswer(blankId: string, word: string) {
-    setCheckState({ mode, checked: false });
+    const blank = blanks.find((item) => item.id === blankId);
+    if (mode === "practice" && word && blank?.answer !== word) {
+      setErrors((current) => current + 1);
+    }
+
     setState((current) => ({
       exerciseId: exercise.id,
       values: {
@@ -92,11 +121,17 @@ export function useExercise(
 
   function statusOf(blankId: string): BlankStatus {
     const selected = answers[blankId];
-    if (!selected) {
-      return mode === "test" && checked ? "wrong" : "empty";
+    if (mode === "test") {
+      if (!checked || reviewedAnswers[blankId] !== selected) {
+        return "empty";
+      }
+
+      return blanks.find((blank) => blank.id === blankId)?.answer === selected
+        ? "correct"
+        : "wrong";
     }
 
-    if (mode === "test" && !checked) {
+    if (!selected) {
       return "empty";
     }
 
@@ -107,11 +142,17 @@ export function useExercise(
 
   function reset() {
     setState({ exerciseId: exercise.id, values: {} });
-    setCheckState({ mode, checked: false });
+    setReviewState({ exerciseId: exercise.id, mode, answers: null });
+    setErrors(0);
   }
 
-  function checkAnswers() {
-    setCheckState({ mode, checked: true });
+  function checkAnswers(): boolean {
+    if (answeredCount !== total) {
+      return false;
+    }
+
+    setReviewState({ exerciseId: exercise.id, mode, answers: { ...answers } });
+    return true;
   }
 
   return {
@@ -122,8 +163,10 @@ export function useExercise(
     statusOf,
     usedWords,
     correctCount,
+    resultCorrectCount,
     answeredCount,
     total,
+    errors,
     isComplete,
     checked,
     checkAnswers,

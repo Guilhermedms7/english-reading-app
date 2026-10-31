@@ -1,10 +1,14 @@
 import { act, renderHook } from "@testing-library/react";
-import { beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { parseCompletedExerciseIds, useProgress } from "./useProgress";
 
 describe("useProgress", () => {
   beforeEach(() => {
     window.localStorage.clear();
+  });
+
+  afterEach(() => {
+    vi.restoreAllMocks();
   });
 
   it("persiste exercícios concluídos sem duplicá-los", () => {
@@ -27,6 +31,7 @@ describe("useProgress", () => {
     ).toEqual({
       completedExerciseIds: ["death-stranding-b2"],
       answersByExercise: {},
+      updatedAtByExercise: {},
       lastExerciseId: null,
     });
   });
@@ -43,6 +48,7 @@ describe("useProgress", () => {
     const { result } = renderHook(() => useProgress());
 
     expect(result.current.isCompleted("death-stranding-b2")).toBe(true);
+    expect(result.current.updatedAtByExercise).toEqual({});
   });
 
   it("migra IDs antigos em progresso, respostas e última história", () => {
@@ -75,6 +81,38 @@ describe("useProgress", () => {
     expect(result.current.lastExerciseId).toBe("death-stranding-b2");
   });
 
+  it("atualiza updatedAt somente quando uma resposta muda", () => {
+    const now = vi.spyOn(Date, "now").mockReturnValue(100);
+    const { result } = renderHook(() => useProgress());
+
+    expect(result.current.updatedAtByExercise).toEqual({});
+    act(() => result.current.saveAnswers("death-stranding-b2", {}));
+    expect(result.current.updatedAtByExercise).toEqual({});
+    expect(result.current.lastExerciseId).toBeNull();
+
+    act(() =>
+      result.current.saveAnswers("death-stranding-b2", {
+        "paragraph-0-blank-1": "dangerous",
+      }),
+    );
+    expect(result.current.updatedAtByExercise["death-stranding-b2"]).toBe(100);
+
+    now.mockReturnValue(200);
+    act(() =>
+      result.current.saveAnswers("death-stranding-b2", {
+        "paragraph-0-blank-1": "dangerous",
+      }),
+    );
+    expect(result.current.updatedAtByExercise["death-stranding-b2"]).toBe(100);
+
+    act(() =>
+      result.current.saveAnswers("death-stranding-b2", {
+        "paragraph-0-blank-1": "terrain",
+      }),
+    );
+    expect(result.current.updatedAtByExercise["death-stranding-b2"]).toBe(200);
+  });
+
   it("limpa respostas e conclusão ao refazer uma história", () => {
     const { result } = renderHook(() => useProgress());
 
@@ -104,5 +142,16 @@ describe("useProgress", () => {
     expect(() => parseCompletedExerciseIds("{")).toThrow(
       "O progresso salvo no navegador não é um JSON válido.",
     );
+  });
+
+  it("ignora o progresso local inválido sem impedir a leitura do hook", () => {
+    window.localStorage.setItem("english-reading-app:progress", "{");
+    const warning = vi.spyOn(console, "warn").mockImplementation(() => {});
+
+    const { result } = renderHook(() => useProgress());
+
+    expect(result.current.completedExerciseIds).toEqual([]);
+    expect(result.current.answersByExercise).toEqual({});
+    expect(warning).toHaveBeenCalled();
   });
 });

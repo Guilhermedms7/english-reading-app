@@ -111,21 +111,36 @@ describe("useExercise", () => {
     expect(result.current.statusOf(firstBlank.id)).toBe("empty");
   });
 
-  it("no modo teste só revela o feedback e risca palavras depois da verificação", () => {
+  it("no modo teste não revela o feedback e risca palavras ao selecionar", () => {
     const { result } = renderHook(() => useExercise(exercise, {}, "test"));
     const firstBlank = result.current.blanks[0];
 
-    act(() => result.current.setAnswer(firstBlank.id, firstBlank.answer));
+    act(() => result.current.setAnswer(firstBlank.id, "ancient"));
 
     expect(result.current.statusOf(firstBlank.id)).toBe("empty");
-    expect(result.current.usedWords.has(firstBlank.answer)).toBe(false);
+    expect(result.current.usedWords.has("ancient")).toBe(true);
     expect(result.current.isComplete).toBe(false);
 
-    act(() => result.current.checkAnswers());
+    let checked = true;
+    act(() => {
+      checked = result.current.checkAnswers();
+    });
+    expect(checked).toBe(false);
+    expect(result.current.statusOf(firstBlank.id)).toBe("empty");
+
+    act(() => {
+      result.current.blanks.forEach((blank) => {
+        result.current.setAnswer(blank.id, blank.answer);
+      });
+    });
+    act(() => {
+      checked = result.current.checkAnswers();
+    });
 
     expect(result.current.statusOf(firstBlank.id)).toBe("correct");
     expect(result.current.usedWords.has(firstBlank.answer)).toBe(true);
-    expect(result.current.isComplete).toBe(false);
+    expect(result.current.isComplete).toBe(true);
+    expect(checked).toBe(true);
   });
 
   it("no modo teste só conclui ao verificar todas as respostas corretas", () => {
@@ -138,7 +153,86 @@ describe("useExercise", () => {
     });
 
     expect(result.current.isComplete).toBe(false);
-    act(() => result.current.checkAnswers());
+    act(() => {
+      result.current.checkAnswers();
+    });
+    expect(result.current.isComplete).toBe(true);
+  });
+
+  it("conta cada escolha errada na prática e zera a contagem ao reiniciar", () => {
+    const { result } = renderHook(() => useExercise(exercise));
+    const firstBlank = result.current.blanks[0];
+
+    act(() => {
+      result.current.setAnswer(firstBlank.id, "ancient");
+      result.current.setAnswer(firstBlank.id, "silent");
+    });
+
+    expect(result.current.errors).toBe(2);
+    act(() => result.current.reset());
+    expect(result.current.errors).toBe(0);
+  });
+
+  it("recalcula acerto, banco e progresso ao trocar ou limpar uma resposta certa", () => {
+    const { result } = renderHook(() => useExercise(exercise));
+    const firstBlank = result.current.blanks[0];
+    const correctAnswer = firstBlank.answer;
+    const wrongAnswer = "ancient";
+
+    act(() => result.current.setAnswer(firstBlank.id, correctAnswer));
+    expect(result.current.statusOf(firstBlank.id)).toBe("correct");
+    expect(result.current.correctCount).toBe(1);
+    expect(result.current.usedWords.has(correctAnswer)).toBe(true);
+
+    act(() => result.current.setAnswer(firstBlank.id, wrongAnswer));
+    expect(result.current.statusOf(firstBlank.id)).toBe("wrong");
+    expect(result.current.correctCount).toBe(0);
+    expect(result.current.answeredCount).toBe(1);
+    expect(result.current.usedWords.has(correctAnswer)).toBe(false);
+    expect(result.current.usedWords.has(wrongAnswer)).toBe(false);
+    expect(result.current.errors).toBe(1);
+
+    act(() => result.current.setAnswer(firstBlank.id, ""));
+    expect(result.current.statusOf(firstBlank.id)).toBe("empty");
+    expect(result.current.correctCount).toBe(0);
+    expect(result.current.answeredCount).toBe(0);
+    expect(result.current.answers[firstBlank.id]).toBe("");
+  });
+
+  it("mantém lacunas editáveis depois da verificação e limpa o estado só da alterada", () => {
+    const { result } = renderHook(() => useExercise(exercise, {}, "test"));
+
+    act(() => {
+      result.current.blanks.forEach((blank, index) => {
+        result.current.setAnswer(
+          blank.id,
+          index === 0 ? "ancient" : blank.answer,
+        );
+      });
+    });
+    act(() => {
+      result.current.checkAnswers();
+    });
+
+    const firstBlank = result.current.blanks[0];
+    const secondBlank = result.current.blanks[1];
+    expect(result.current.statusOf(firstBlank.id)).toBe("wrong");
+    expect(result.current.statusOf(secondBlank.id)).toBe("correct");
+
+    act(() => result.current.setAnswer(secondBlank.id, "silent"));
+    expect(result.current.statusOf(firstBlank.id)).toBe("wrong");
+    expect(result.current.statusOf(secondBlank.id)).toBe("empty");
+    expect(result.current.usedWords.has(secondBlank.answer)).toBe(false);
+    expect(result.current.isComplete).toBe(false);
+
+    act(() => {
+      result.current.setAnswer(firstBlank.id, firstBlank.answer);
+      result.current.setAnswer(secondBlank.id, secondBlank.answer);
+    });
+    act(() => {
+      result.current.checkAnswers();
+    });
+    expect(result.current.statusOf(firstBlank.id)).toBe("correct");
     expect(result.current.isComplete).toBe(true);
   });
 });
