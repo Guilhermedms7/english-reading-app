@@ -1,0 +1,28 @@
+{
+  "id": "cyberpunk-edgerunners-season-1-b1",
+  "level": "B1",
+  "category": "anime",
+  "title": "Cyberpunk: Edgerunners (Season 1)",
+  "summary": "David encontra uma família nas ruas de Night City",
+  "durationMinutes": 8,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "David Martinez is a student in Night City, where wealthy families enjoy safer lives. After a personal {{tragedy}}, he must {{adjust}} to a future without familiar support. His plans change before he is ready.",
+    "He meets Lucy, a skilled netrunner, who introduces him to mercenaries taking dangerous jobs for {{money}}. Their work helps them {{earn}} a living, but each task carries risk. David sees a chance to start over.",
+    "Leader Maine lets David join the crew. Military technology gives David unusual {{speed}}, but frequent use can harm his body; he must learn when to {{stop}}. The team depends on each member's abilities.",
+    "The work brings excitement and belonging. David learns to plan jobs and share information; {{teamwork}} helps the crew {{protect}} one another when missions go wrong. Trust grows as they face danger together.",
+    "Lucy hopes to leave Night City, while David imagines a future with the crew. Their hopes bring them closer, though neither can easily {{escape}} the city's problems. Their different dreams sometimes make planning difficult.",
+    "Rivals and corporations increase the pressure. As David accepts more responsibility, he begins to {{rely}} on technology to keep pace with experienced crew members. He wants to prove he can handle the work.",
+    "Friends see his body struggling, but ambition makes warnings easy to {{dismiss}}. Pushing beyond physical limits may carry a lasting {{cost}}. The crew worries that his choices are becoming harder to reverse.",
+    "David wants to help his crew, yet each risky decision creates consequences. Their loyalty is tested as personal goals and shared plans {{collide}}. They must decide what they are willing to risk for one another.",
+    "The season follows David's search for a meaningful life. In a city that sells dreams but rarely protects people, friendship offers hope and a reason to {{continue}}. His story shows how quickly ambition can change a person's path."
+  ],
+  "distractors": [
+    "careful",
+    "celebration",
+    "distant",
+    "ordinary",
+    "quietly",
+    "victory"
+  ]
+}

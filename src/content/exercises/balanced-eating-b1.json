@@ -1,0 +1,20 @@
+{
+  "id": "balanced-eating-b1",
+  "level": "B1",
+  "category": "real-world",
+  "title": "Building Balanced Meals",
+  "summary": "Saúde · variedade e escolhas na alimentação",
+  "durationMinutes": 8,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "A balanced meal does not need to be complicated or expensive. It can include different foods that provide energy and support the body's daily {{needs}}. Familiar foods can still be {{nutritious}}.",
+    "Many people try to include vegetables or fruit, a source of protein, and a grain such as rice or bread. The exact {{combination}} depends on culture, budget, and personal taste. The right {{portion}} can also vary.",
+    "Protein can come from beans, eggs, fish, meat, tofu, or other foods. Having several options makes it easier to {{choose}} meals that fit different diets. Plant foods can {{provide}} protein too.",
+    "Drinking water throughout the day supports normal body functions. Sugary drinks can be enjoyable, but water is often a simple way to stay {{hydrated}}.",
+    "Planning a few meals may help households use food before it goes bad. A shopping list can also reduce {{waste}} and make a busy week easier. Safe leftovers can be saved for another {{meal}}.",
+    "Food advice online can sound strict, but health is not measured by one meal. Flexible habits are often more {{sustainable}} than rules that are difficult to follow.",
+    "People have different needs, and some must avoid certain ingredients for health or religious reasons. Checking the {{ingredients}} can help them choose safely. Respecting those differences makes shared meals more {{welcoming}}.",
+    "Eating well is not about choosing perfect food every time. A varied pattern, realistic portions, and attention to how the body feels can support long-term {{wellbeing}}."
+  ],
+  "distractors": ["accident", "ceiling", "competition", "disappear", "empty", "mountain", "nervous", "ticket"]
+}

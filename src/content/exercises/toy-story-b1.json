@@ -1,0 +1,21 @@
+{
+  "id": "toy-story-b1",
+  "level": "B1",
+  "category": "movies",
+  "title": "Toy Story",
+  "summary": "Brinquedos que ganham vida",
+  "durationMinutes": 5,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "Toy Story imagines what toys might do when people are not watching. A new arrival changes the group's usual {{balance}}, and familiar routines suddenly feel different.",
+    "The toys have different ideas about what matters. To solve a problem together, they must learn to {{cooperate}} instead of trying to work alone.",
+    "Some characters feel {{jealous}} when a new friend receives attention. Others hide their {{fears}} because they do not want the group to think they are weak.",
+    "Confidence can be helpful, but it can also lead to mistakes. One toy believes he can {{fly}} and then discovers that he needs {{help}} from his friends.",
+    "The group shows {{patience}} as they learn more about one another. A disagreement does not have to end a friendship if everyone is willing to listen.",
+    "The toys travel beyond the {{bedroom}} and search for their young {{owner}}. The familiar house looks much larger when they must cross it on their own.",
+    "They make a careful {{plan}}, find a safe {{route}}, and try to return before the family {{moves}}. Their journey teaches them to trust one another.",
+    "The toys have to solve small problems without help from the people in the house. Each one contributes an idea, even when the first plan fails.",
+    "By the time they return, the group has changed. A new friend no longer feels like a threat, and the toys understand why teamwork matters."
+  ],
+  "distractors": ["blankets", "kitchens", "mountains", "numbers"]
+}

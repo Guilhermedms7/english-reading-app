@@ -1,0 +1,20 @@
+{
+  "id": "artificial-intelligence-b2",
+  "level": "B2",
+  "category": "real-world",
+  "title": "Understanding Artificial Intelligence",
+  "summary": "Tecnologia · IA, dados e limitações",
+  "durationMinutes": 8,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "Artificial intelligence describes computer systems designed to perform tasks that usually require human skills. Some systems can recognize images, translate text, or make a {{prediction}} from examples. Each is built for a {{specific}} task.",
+    "During training, a model processes large amounts of {{data}}. It learns patterns in those examples, but it does not understand the world exactly as a person does.",
+    "The quality of an answer depends partly on the information used to build the system. If important groups or situations are missing, the results may be {{biased}} or less {{reliable}}.",
+    "Generative AI can produce new text, pictures, or sound in response to a request. The result may seem confident even when a detail is {{incorrect}}, so users should check important claims.",
+    "These tools can help people brainstorm, summarize material, or complete routine work. They work best when a person reviews the result and provides useful {{context}}. Careful feedback can {{improve}} what the system produces.",
+    "AI systems can also repeat unfair patterns found in their training examples. Developers need to test for possible {{harm}} and explain where the technology may fail.",
+    "Privacy is another concern. Before entering personal information, users should understand how a service stores or uses the {{information}} they provide.",
+    "Artificial intelligence is neither a perfect solution nor a single kind of machine. Learning how it works helps people use it with {{care}}, ask better questions, and make informed {{decisions}}."
+  ],
+  "distractors": ["applause", "blanket", "careless", "distance", "festival", "mountain", "ordinary", "weather"]
+}

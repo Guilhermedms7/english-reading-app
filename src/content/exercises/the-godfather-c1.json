@@ -1,0 +1,21 @@
+{
+  "id": "the-godfather-c1",
+  "level": "C1",
+  "category": "movies",
+  "title": "The Godfather",
+  "summary": "Lealdade familiar e custo do poder",
+  "durationMinutes": 10,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "The Godfather explores the tension between family identity and the pursuit of power. Its measured scenes let gestures carry an unspoken {{subtext}}, while loyalty becomes entangled with {{obligation}}.",
+    "The family name creates a sense of {{belonging}}, but it also brings expectations that are difficult to refuse. Private affection and public responsibility often pull people in different directions.",
+    "As the central figure adapts to a criminal institution, personal {{ambition}} gradually changes how he sees his role. Decisions that once seemed temporary begin to shape a lasting identity.",
+    "A private {{meeting}} can alter the balance between two families. Every participant listens for what is said, but also for what is deliberately left out.",
+    "Michael studies each {{response}} before deciding how to {{proceed}}. A pause can reveal uncertainty, while a calm answer may hide a disagreement.",
+    "A trusted {{advisor}} offers a cautious {{recommendation}}. Even a public {{celebration}} can carry an undertone of {{unease}} when old conflicts remain unresolved.",
+    "The family's name carries both {{influence}} and a lasting {{burden}}. The story asks whether power can protect a family without changing the people who hold it.",
+    "The film's restrained style allows viewers to draw meaning from what remains unspoken. A formal meal can feel tense when the people at the table do not share the same aims.",
+    "Its central conflict is not simply about gaining authority. It is also about what a person gives up while trying to preserve a family and the identity attached to it."
+  ],
+  "distractors": ["amusement", "innocence", "openness", "uncertainty"]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "cyberpunk-2077-b2",
+  "level": "B2",
+  "category": "games",
+  "title": "Cyberpunk 2077",
+  "summary": "Sobreviver e escolher em Night City",
+  "durationMinutes": 9,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "Cyberpunk 2077 takes place in Night City, where corporations have great {{influence}} over daily life. The player creates V, a mercenary hoping to {{survive}}. Each district reflects a different struggle for money, safety, and status.",
+    "A job leads V to the Relic, a neural chip. The plan goes {{wrong}}, and its effect makes Johnny Silverhand's digital presence hard to {{ignore}}. V must now deal with a voice and memories that are not their own.",
+    "V looks for a way to remove the chip. Each lead reveals new interests, turning the search into more than a simple {{mission}}; V must {{investigate}} each risk. Some people want to help, while others see an opportunity.",
+    "Fixers offer dangerous work, while friends give advice for different reasons. V must decide whom to {{trust}} and consider what others expect in {{return}}. Even a useful alliance may create a new obligation.",
+    "Cyberware can improve abilities, but it cannot guarantee freedom. Corporate power may {{limit}} ordinary people's choices, and new equipment cannot {{remove}} every danger. Technology changes what people can do, not who controls the city.",
+    "Johnny's memories become part of V's daily life. Their arguments about rebellion, {{identity}}, and {{control}} reveal two different views of the city. Neither character can fully dismiss the other's experience.",
+    "Players can approach situations in different ways. A choice may protect one relationship but hurt another, with no clearly {{perfect}} answer and lasting {{consequences}}. The story allows players to decide which costs they can accept.",
+    "Night City rewards ambition while exposing its costs. V must decide whether to gain influence, protect others, or choose who to {{become}}. Changing alliances can make those goals difficult to combine.",
+    "The personal conflict reflects a larger one. Corporate power shapes the city, yet V's decisions affect who gets help and what people will {{sacrifice}}. Exploring different districts also reveals how differently residents experience the same streets."
+  ],
+  "distractors": [
+    "careless",
+    "celebrate",
+    "ordinary",
+    "patient",
+    "separate",
+    "victory"
+  ]
+}

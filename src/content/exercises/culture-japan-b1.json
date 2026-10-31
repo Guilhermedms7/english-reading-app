@@ -1,0 +1,20 @@
+{
+  "id": "culture-japan-b1",
+  "level": "B1",
+  "category": "real-world",
+  "title": "Everyday Culture in Japan",
+  "summary": "Culturas · costumes e vida cotidiana no Japão",
+  "durationMinutes": 8,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "Japan is often introduced through images of temples, trains, and busy streets. These are parts of the country, but no single picture can represent its full {{diversity}}. Its landscapes range from mountains to coastal {{areas}}.",
+    "Daily life differs between large cities and smaller communities. People may follow different {{routines}} depending on where they live, work, or study. Local {{differences}} shape everyday habits.",
+    "Some visitors notice customs around shoes, greetings, or shared spaces. Learning a local {{custom}} can show respect, though practices may vary between families and places.",
+    "Japanese food is also varied. A meal may include rice, soup, vegetables, or many other dishes, and regional {{specialties}} reflect local ingredients and history. Markets often show which {{ingredients}} are common nearby.",
+    "Traditional arts continue alongside modern music, games, design, and technology. Rather than being opposites, these parts can {{influence}} one another in everyday culture.",
+    "The Japanese language uses several writing systems, and people speak in different styles depending on the situation. A polite {{expression}} may be suitable at work but sound unusual among close friends.",
+    "Travelers can learn more by listening and asking thoughtful questions. It is better to avoid treating one person's experience as {{typical}} of everyone in the country.",
+    "Culture changes over time as people move, communicate, and create new traditions. Understanding Japan means noticing both its history and the {{variety}} of lives people lead today. Visitors can stay {{curious}} when a custom is unfamiliar."
+  ],
+  "distractors": ["accident", "careless", "empty", "forget", "heavy", "ordinary", "quietly", "victory"]
+}

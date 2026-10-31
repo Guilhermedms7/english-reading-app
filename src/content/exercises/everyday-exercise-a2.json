@@ -1,0 +1,20 @@
+{
+  "id": "everyday-exercise-a2",
+  "level": "A2",
+  "category": "real-world",
+  "title": "Movement in Everyday Life",
+  "summary": "Saúde · movimento e atividade no dia a dia",
+  "durationMinutes": 7,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "Exercise can be part of an ordinary day. Walking to a nearby shop or taking the stairs adds more {{movement}} to a person's routine. Gardening or housework can {{count}} too.",
+    "Some people enjoy sports, while others prefer dancing, cycling, or a walk in the park. Finding an activity you like can make it easier to {{continue}}. A team game can also clear the {{mind}}.",
+    "A short session is still useful when a busy day leaves little free time. The important thing is to begin at a {{comfortable}} pace and add time {{gradually}}.",
+    "Before trying a new activity, people can prepare their clothes and choose a safe {{place}}. Checking the weather can help them stay {{safe}}.",
+    "Moving with a friend can make exercise more {{enjoyable}}. They can encourage one another and agree on a time that works for both. Music can make a walk feel {{pleasant}}.",
+    "Rest is also important. If a person feels pain or unusual tiredness, it is sensible to {{stop}} and give the body time to recover.",
+    "There is no single activity that is right for everyone. People can choose movement that fits their health, schedule, and {{ability}}.",
+    "Small habits can grow over time. A regular walk or a few minutes of stretching may help someone feel more {{active}} during the week. Even a short session can fit into a busy schedule."
+  ],
+  "distractors": ["borrow", "careless", "cloud", "forget", "museum", "quietly", "shelf", "tomorrow"]
+}

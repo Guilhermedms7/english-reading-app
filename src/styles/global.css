@@ -1,0 +1,41 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #f8fafc;
+  background: #0f172a;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --color-background: #0f172a;
+  --color-surface: #111827;
+  --color-surface-raised: #1f2937;
+  --color-text: #f8fafc;
+  --color-muted: #cbd5e1;
+  --color-border: rgb(255 255 255 / 10%);
+  --color-accent: #38bdf8;
+  --color-correct: #15803d;
+  --color-wrong: #b91c1c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 12px;
+  line-height: 1.8;
+  background: linear-gradient(180deg, #0f172a, #1e293b);
+}
+
+button,
+select {
+  font: inherit;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 8px;
+  }
+}

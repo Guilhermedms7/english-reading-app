@@ -1,0 +1,21 @@
+{
+  "id": "minecraft-a2",
+  "level": "A2",
+  "category": "games",
+  "title": "Minecraft",
+  "summary": "Sua primeira noite sobrevivendo",
+  "durationMinutes": 4,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "In Minecraft, each new game begins in a large {{world}}. The land is made of many small {{blocks}}, and the player can walk across hills, forests, and open fields.",
+    "The sun gives players time to explore. They collect {{wood}} from trees and find {{stone}} near the ground. These useful things help them prepare for the days ahead.",
+    "With a few materials, players can make simple {{tools}}. They also look for {{food}}, because exploring takes energy. A quiet place to rest can make a long day easier.",
+    "The sky changes color as evening arrives. Before {{night}} comes, a player may {{build}} a small home with a door and a roof. It does not need to be beautiful; it needs to be safe.",
+    "A good {{shelter}} gives the player a place to wait until morning. Inside, they can organize their things, watch the weather, and decide what to do next.",
+    "When the sun rises, a nearby {{cave}} may offer a new path. A narrow {{river}} can lead toward a different part of the map, so the player looks before crossing.",
+    "There is no single route through this world. Some players travel far, while others improve their home. Moving with {{care}} helps them learn from each new place.",
+    "A player can also make a garden or a tall tower. Every home looks different because each person chooses what to make and where to go.",
+    "After a long day, the player can watch the sun set from the door. Tomorrow brings more places to see and new things to make."
+  ],
+  "distractors": ["bread", "paint", "quiet", "window"]
+}

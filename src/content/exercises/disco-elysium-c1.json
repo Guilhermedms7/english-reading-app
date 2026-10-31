@@ -1,0 +1,21 @@
+{
+  "id": "disco-elysium-c1",
+  "level": "C1",
+  "category": "games",
+  "title": "Disco Elysium",
+  "summary": "Investigue um caso e as próprias contradições",
+  "durationMinutes": 10,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "Disco Elysium frames an investigation as an encounter with a fractured sense of self. The detective's inner voices turn abstract {{ideologies}} into personal arguments, while the damaged city resists a simple {{interpretation}}.",
+    "Progress depends less on force than on tolerating {{ambiguity}}. A witness may remember one detail clearly and another poorly, and the detective must notice how memory can {{distort}} a conclusion.",
+    "Dialogue often hinges on {{nuance}}. A hesitant reply or a carefully chosen word can {{undermine}} a confident theory, even when the speaker does not intend to change the direction of the conversation.",
+    "The detective must {{reconcile}} contradictory accounts without reducing them to a single {{narrative}}. Each version reveals something, but no version explains everything.",
+    "The game's skill checks make uncertainty feel almost {{mechanical}}. A thought can help in one conversation and distract in another, so certainty is never a guarantee of success.",
+    "The city's history remains stubbornly {{contested}}. Different people describe the same streets through their own losses, hopes, and political commitments.",
+    "Even failure can {{reframe}} an encounter. By admitting the limits of {{objectivity}}, the detective may discover a more honest question than the one he first set out to answer.",
+    "The investigation therefore becomes an exercise in attention. What appears irrelevant may reveal the assumptions a witness uses to make sense of the past.",
+    "Rather than offer a clean account of the city, the narrative lets incompatible perspectives remain visible. Understanding grows through comparison, not through a single authoritative voice."
+  ],
+  "distractors": ["certainty", "decoration", "harmony", "simplicity"]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "friends-b1",
+  "level": "B1",
+  "category": "series",
+  "title": "Friends",
+  "summary": "Amigos dividem conversas e mudanças",
+  "durationMinutes": 5,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "Friends centers on a group of adults building their lives in New York. They meet after work to talk about new {{plans}}, everyday problems, and the people they care about.",
+    "A joke can make a difficult day feel lighter, but it does not always hide a person's {{worries}}. A quiet {{conversation}} often helps the group understand what is really going on.",
+    "Their routines change as people try new things. One friend may enjoy {{cooking}}, while another looks for more {{acting}} work or considers a different job.",
+    "A visit to a local {{museum}} can become an excuse to spend time together. At home, someone may pick up a {{guitar}} and turn an ordinary evening into a small performance.",
+    "Starting a new {{career}} takes patience. Friends listen, offer practical advice, and sometimes use {{humor}} to make a nervous moment easier.",
+    "Not every plan will {{succeed}} the first time. A missed appointment or a misunderstanding can cause frustration, but the group learns to apologize and try again.",
+    "Over time, these small acts of support help the friends face unexpected {{change}}. They may disagree, but they continue to show up for one {{another}}.",
+    "Living in a busy city gives them plenty to talk about. A new apartment, a different schedule, or an awkward first date can become a story they share.",
+    "Their friendship is not perfect, and that is part of what makes it feel familiar. They learn from mistakes and make room for each other's differences."
+  ],
+  "distractors": ["forest", "lesson", "pocket", "season"]
+}

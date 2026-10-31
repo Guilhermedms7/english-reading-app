@@ -1,0 +1,28 @@
+{
+  "id": "death-stranding-b2",
+  "topicId": "death-stranding",
+  "level": "B2",
+  "category": "games",
+  "title": "Death Stranding",
+  "summary": "Reconnectar um mundo isolado",
+  "durationMinutes": 8,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "In Death Stranding, society has almost completely collapsed after a mysterious event changed the relationship between life and death. People started living in isolated shelters because traveling across the country became extremely {{dangerous}}. Sam Bridges works as a courier whose mission is to reconnect society.",
+    "Unlike traditional action games, Death Stranding focuses heavily on movement and planning. Every mountain, river, and hill can become an obstacle, forcing players to carefully analyze the {{terrain}} before starting their trip. Because of this, success depends more on preparation than acting quickly or {{aggressively}}.",
+    "One of the game's most unique features is asynchronous multiplayer. Players can leave ladders, bridges, signs, and equipment behind to {{support}} other people. This creates a sense that society becomes stronger when humans work {{together}}.",
+    "The world itself constantly creates tension. Areas affected by Timefall rain age objects {{rapidly}}, making exploration more difficult. During these sections, enemies remain mostly {{invisible}}, forcing players to move carefully.",
+    "Another important theme is isolation. Many characters have experienced loss and became emotionally distant. Sam himself prefers remaining {{distant}} from others, but eventually realizes emotional pain does not simply {{disappear}}.",
+    "The narrative asks philosophical questions about technology and human relationships. Rebuilding civilization requires trust, cooperation, and shared {{responsibility}}. Eventually players understand that survival depends on remaining {{connected}} with others.",
+    "Many players initially described Death Stranding as only a delivery simulator. However, the slow pace eventually feels surprisingly {{rewarding}} because long journeys encourage reflection. The game teaches that understanding the {{journey}} matters more than simply reaching the destination.",
+    "Ultimately, Death Stranding presents an optimistic message. Even after disaster and isolation, progress becomes possible when people choose connection instead of {{separation}}."
+  ],
+  "distractors": [
+    "ancient",
+    "silent",
+    "temporary",
+    "valuable",
+    "violent",
+    "wooden"
+  ]
+}

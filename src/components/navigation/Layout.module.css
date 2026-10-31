@@ -1,0 +1,61 @@
+.header {
+  border-bottom: 1px solid var(--color-border);
+  background: rgb(17 24 39 / 85%);
+}
+
+.headerContent,
+.content {
+  width: min(100%, 68.75rem);
+  margin: 0 auto;
+}
+
+.headerContent {
+  padding: 10px 0;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-text);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brandIcon {
+  width: 30px;
+  height: 30px;
+}
+
+.content {
+  padding: 28px 0 48px;
+}
+
+.skipLink {
+  position: absolute;
+  z-index: 2;
+  top: 8px;
+  left: 8px;
+  padding: 8px 12px;
+  transform: translateY(-150%);
+  border-radius: 6px;
+  background: var(--color-text);
+  color: var(--color-background);
+}
+
+.skipLink:focus {
+  transform: translateY(0);
+}
+
+.brand:focus-visible,
+.skipLink:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .content {
+    padding-top: 20px;
+  }
+}

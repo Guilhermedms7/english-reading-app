@@ -1,0 +1,20 @@
+{
+  "id": "brain-rot-b2",
+  "level": "B2",
+  "category": "real-world",
+  "title": "Brain Rot and Digital Habits",
+  "summary": "Tecnologia · atenção e consumo de conteúdo",
+  "durationMinutes": 8,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "The phrase {{brain rot}} is often used online to describe the feeling of spending too much time with shallow or repetitive content. It is an informal expression, not a medical {{diagnosis}}.",
+    "Short videos and endless feeds make it easy to keep {{scrolling}}. Each new post appears quickly, so a person may continue watching without making a clear {{choice}}.",
+    "This kind of content is not automatically harmful. A funny clip can help someone relax, but constant {{distraction}} may make longer tasks feel less {{appealing}}.",
+    "People sometimes notice that they reach for a phone whenever a quiet moment appears. This habit can {{interrupt}} reading, conversation, or time spent thinking without a screen.",
+    "Recommendation systems learn from what users watch and share. Their suggestions can be {{useful}}, yet they may also keep people inside a narrow {{pattern}} of similar posts.",
+    "A practical response is not to blame individuals for every design choice. Instead, users can set a {{limit}}, turn off some alerts, or keep the phone away during focused work.",
+    "Taking a short break can create space to decide what deserves attention. Reading, walking, or talking with a friend offers a different kind of {{stimulation}} and can restore a sense of {{balance}}.",
+    "Digital habits vary from person to person. The goal is not to reject entertainment, but to notice when a feed controls the time and focus someone wanted to {{protect}}."
+  ],
+  "distractors": ["accident", "ancient", "celebration", "confusion", "demand", "equipment", "festival", "permission"]
+}

@@ -1,0 +1,16 @@
+.badge {
+  display: inline-flex;
+  min-width: 3.25rem;
+  justify-content: center;
+  padding: 5px 10px;
+  border: 1px solid rgb(148 163 184 / 65%);
+  border-radius: 999px;
+  color: #e2e8f0;
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+.completed {
+  border-color: #16a34a;
+  background: rgb(21 128 61 / 28%);
+}

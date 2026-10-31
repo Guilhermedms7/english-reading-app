@@ -1,0 +1,28 @@
+{
+  "id": "cyberpunk-edgerunners-season-2-b2",
+  "level": "B2",
+  "category": "anime",
+  "title": "Cyberpunk: Edgerunners (Season 2)",
+  "summary": "Novas vidas e velhas feridas em Night City",
+  "durationMinutes": 9,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "Cyberpunk: Edgerunners 2 returns to Night City with a new cast and a story that stands alone. People may become famous for a moment, then be {{forgotten}}. The city offers attention, but rarely lasting {{respect}}.",
+    "Weak was once known as a cyberpunk legend, but his life has changed. Forced to live without chrome, he must find a new {{purpose}}. Without his old identity, he has to {{rebuild}} his place in a city that has moved on.",
+    "D, a deadly nomad, follows another path. The search for {{revenge}} brings D close to corporate secrets that powerful people want hidden. Every clue may create an opportunity or a serious {{threat}}.",
+    "The characters pursue separate goals, but their stories develop alongside one another. Personal choices can pull strangers into the same conflict, making each {{connection}} difficult to predict. Their plans may {{intersect}} unexpectedly.",
+    "The series explores family and {{legacy}}. People inherit more than money or a name; they also face expectations and unfinished problems. Some try to {{break}} away from the past, while others feel responsible for it.",
+    "Obsession can provide direction, but it can also narrow a person's view. A goal that first seems {{necessary}} may control every decision. The story asks whether determination can become a {{weakness}}.",
+    "The characters must judge what they hear and decide whose version to believe. Another person's {{perspective}} may change what first seemed certain, especially when important details are missing.",
+    "As the stories intertwine, hopes and regrets become part of one struggle. The characters try to survive without losing what they still {{value}}. Their choices affect people beyond their immediate circle.",
+    "This standalone season presents Night City through new lives, not a repeat of the first story. It asks what people owe their families and how the past shapes the future. Can anyone {{escape}} the city's influence?"
+  ],
+  "distractors": [
+    "careless",
+    "comfort",
+    "honest",
+    "peaceful",
+    "routine",
+    "victory"
+  ]
+}

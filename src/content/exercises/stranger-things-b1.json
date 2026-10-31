@@ -1,0 +1,21 @@
+{
+  "id": "stranger-things-b1",
+  "level": "B1",
+  "category": "series",
+  "title": "Stranger Things",
+  "summary": "Mistério em uma cidade pequena",
+  "durationMinutes": 7,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "In Stranger Things, an unexplained event unsettles a close-knit town. A group of young friends follows a trail of {{clues}}, while adults search for answers through their own {{questions}}.",
+    "At first, the children and adults work separately. Gradually, they discover that their concerns may have a {{common}} source, and trust becomes essential to the {{search}}.",
+    "A sudden {{disappearance}} brings neighbors together. People share what they saw and compare details, even when they are unsure which memories are accurate.",
+    "A local {{scientist}} seems to know more than he says. His careful explanations do not answer every question, so the friends decide to look for more information.",
+    "A faint {{signal}} leads them toward an old {{building}} at the edge of town. The place looks ordinary from outside, but its locked doors raise new questions.",
+    "The friends collect {{evidence}} and share it with a trusted {{teacher}}. Working together helps them notice details that one person might miss.",
+    "As danger gets {{closer}}, the group must stay {{brave}} and protect one another. The mystery is frightening, but their friendship gives them a reason to continue.",
+    "The adults also learn that listening matters. Information from a child may seem unusual at first, but it can point toward an important answer.",
+    "The town's familiar streets now feel different. Each new discovery changes what the characters believe and asks them to reconsider whom they can trust."
+  ],
+  "distractors": ["comfort", "garden", "holiday", "silence"]
+}

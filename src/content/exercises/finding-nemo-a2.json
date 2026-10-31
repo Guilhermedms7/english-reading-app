@@ -1,0 +1,21 @@
+{
+  "id": "finding-nemo-a2",
+  "level": "A2",
+  "category": "movies",
+  "title": "Finding Nemo",
+  "summary": "Uma viagem pelo oceano em busca de família",
+  "durationMinutes": 4,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "Finding Nemo is a story about a small fish and his {{father}}. They live in the {{ocean}}, where every day brings familiar places and routines.",
+    "One day, the young fish becomes lost. His father starts a long {{journey}} to find him, asking for help along the {{way}}.",
+    "Nemo meets a friendly {{turtle}} and swims past a bright {{reef}}. The new places feel very different from home, but he keeps trying to stay calm.",
+    "His father asks another {{fish}} for help. Together, they cross the wide {{sea}} and follow stories about where Nemo might be.",
+    "A small {{boat}} passes through the water. The father watches carefully, hoping to find a sign that points toward his son.",
+    "Nemo remembers his father's {{voice}}. That memory helps him feel brave while he waits near a safe {{place}}.",
+    "Both father and son meet helpful friends during their travels. At last, they find each other, and the family is {{together}} again. Some parts of the trip are difficult, but they keep moving and ask for help when they need it.",
+    "The journey is long, but every kind stranger makes it a little easier. The ocean is large, and there are many paths to follow.",
+    "When the family is safe, they can return to their home and tell one another about the people they met along the way."
+  ],
+  "distractors": ["garden", "pencil", "school", "window"]
+}

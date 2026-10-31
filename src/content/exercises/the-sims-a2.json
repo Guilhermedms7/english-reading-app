@@ -1,0 +1,21 @@
+{
+  "id": "the-sims-a2",
+  "level": "A2",
+  "category": "games",
+  "title": "The Sims",
+  "summary": "Crie personagens e acompanhe suas rotinas",
+  "durationMinutes": 5,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "In The Sims, players create characters and guide them through ordinary days. Each person makes different {{choices}}, from what to eat to how to spend free time. Small decisions can change the shape of a day.",
+    "A Sim may practice a new {{skill}} in the kitchen, at a desk, or outside. Learning takes time, but it can open new opportunities and give the character more confidence.",
+    "A steady {{routine}} helps characters balance work, rest, and friendship. Players can decide when someone should {{sleep}} and when it is time to get ready for the next morning.",
+    "Relationships grow when people spend time together. A Sim can invite a {{friend}} over, share a meal, or talk about a recent {{change}} in their life.",
+    "The home also needs attention. Cleaning a {{room}} makes it more comfortable, while a visit to the {{park}} offers a chance to meet people outside.",
+    "A job can provide {{money}} for useful things, but work is only one part of life. A hobby gives a character a reason to {{relax}} after a busy day.",
+    "A new {{neighbor}} may become a close friend over time. Regular {{exercise}} can improve a character's mood, and the player decides how to balance all these needs.",
+    "No two households have exactly the same story. A busy family may need a quiet evening, while a new character may want to meet the people nearby.",
+    "The game gives players room to try different routines. If one plan does not work, they can make a change and see how the characters respond."
+  ],
+  "distractors": ["engine", "island", "weather", "window"]
+}

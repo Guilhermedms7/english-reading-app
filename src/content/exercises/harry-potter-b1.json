@@ -1,0 +1,21 @@
+{
+  "id": "harry-potter-b1",
+  "level": "B1",
+  "category": "movies",
+  "title": "Harry Potter",
+  "summary": "Uma escola de magia e novas amizades",
+  "durationMinutes": 7,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "The Harry Potter films follow a young wizard as he enters a hidden world of magic. At school, lessons and friendships help him understand an unfamiliar {{community}}.",
+    "Students carry books through an old {{castle}} and learn how to use simple {{spells}}. Their lessons require practice, and not every attempt works the first time.",
+    "Each year brings new {{challenges}}. The young characters discover that asking questions can be as important as knowing the right answer.",
+    "Harry finds a strange {{message}} and asks his closest {{friends}} what it might mean. They compare what they know before choosing what to do next.",
+    "A wise {{teacher}} offers a useful {{warning}}, but the students still have to make their own decisions. Listening carefully helps them avoid a careless mistake.",
+    "When the friends prepare for a difficult {{journey}}, they rely on {{courage}} and {{cooperation}}. Each person brings a different strength to the group.",
+    "Magic can make the world exciting, but friendship matters in ordinary moments too. Honest words help the students build {{trust}} and face uncertainty together.",
+    "The school brings together children with different families and experiences. They may disagree about what is fair, but working together helps them understand one another.",
+    "As the years pass, the characters become more responsible for their choices. Their world grows more complicated, yet the friendships they form remain important."
+  ],
+  "distractors": ["comfort", "distance", "silence", "weather"]
+}

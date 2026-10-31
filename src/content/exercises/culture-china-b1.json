@@ -1,0 +1,20 @@
+{
+  "id": "culture-china-b1",
+  "level": "B1",
+  "category": "real-world",
+  "title": "The Many Cultures of China",
+  "summary": "Culturas · diversidade regional na China",
+  "durationMinutes": 8,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "China is a large country with many regions, languages, and local histories. Its people do not share one identical {{experience}}, and daily life can differ greatly from place to place. Communities also speak different {{languages}}.",
+    "Major cities such as Beijing and Shanghai have busy streets and modern transport. Smaller towns and rural areas may have different {{rhythms}} and local needs. Jobs and {{transport}} shape daily routines.",
+    "Food is one way to notice regional differences. Ingredients and cooking styles change across the country, so a single dish cannot describe all Chinese {{cuisine}}. A local {{menu}} may surprise visitors.",
+    "The country has many holidays and family traditions. Lunar New Year is widely celebrated, but the way people mark the occasion can vary between {{communities}}.",
+    "Mandarin is the official language, while many other languages and dialects are spoken. A person's accent or vocabulary may reflect their {{region}} and family background.",
+    "China's history includes ancient inventions, changing governments, and new technologies. Understanding the present often means considering how the {{past}} continues to shape people's lives. New ideas can {{combine}} with older practices.",
+    "Books, films, and travel stories can introduce new perspectives, but they always show only part of a large society. Good questions help readers avoid {{assumptions}}.",
+    "Learning about China takes curiosity and care. Recognizing regional variety makes it easier to see individuals as people with different {{identities}}, not as examples of one stereotype."
+  ],
+  "distractors": ["careless", "celebrate", "empty", "forget", "immediately", "nervous", "quietly", "victory"]
+}

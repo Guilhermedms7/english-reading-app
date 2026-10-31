@@ -1,0 +1,20 @@
+{
+  "id": "healthy-sleep-a2",
+  "level": "A2",
+  "category": "real-world",
+  "title": "Sleep and Daily Routines",
+  "summary": "Saúde · rotina e hábitos de sono",
+  "durationMinutes": 7,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "Sleep gives the body and mind time to {{rest}}. People may feel tired or find it hard to focus after a night with too little sleep. Enough sleep can support {{attention}} and mood.",
+    "A regular bedtime can help the body follow a daily {{routine}}. Going to bed at a similar time each night makes the evening easier to plan. A steady schedule gives the body a clear {{signal}}.",
+    "A quiet, dark room can feel more {{comfortable}} for sleeping. Some people also prefer a cool room and a soft blanket. Less noise may help someone {{settle}}.",
+    "Screens can keep people busy late at night. Putting a phone away gives the mind time to {{relax}} before bed.",
+    "A small evening habit, such as reading a book, can help someone {{prepare}} for sleep. The activity should feel calm, not like another difficult job. A warm shower can become a relaxing {{ritual}}.",
+    "Drinks with caffeine may make it harder to fall asleep. Choosing water or another drink without caffeine can be a helpful {{change}}.",
+    "People do not all need the same routine, and one bad night can happen to anyone. If sleep problems continue, it is wise to talk with a health {{professional}}. They can help find the {{cause}}.",
+    "Good sleep is part of caring for the body, along with food and movement. A steady routine may help people feel more {{awake}} and ready for the day."
+  ],
+  "distractors": ["angry", "borrow", "corner", "dangerous", "forget", "invite", "market", "travel"]
+}

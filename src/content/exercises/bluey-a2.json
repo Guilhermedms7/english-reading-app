@@ -1,0 +1,21 @@
+{
+  "id": "bluey-a2",
+  "level": "A2",
+  "category": "series",
+  "title": "Bluey",
+  "summary": "Brincadeiras que transformam o dia",
+  "durationMinutes": 4,
+  "instructions": "Fill the blanks using context clues",
+  "paragraphs": [
+    "Bluey is a young dog who likes to {{play}} with her family. On an ordinary afternoon, a simple idea can become a new {{adventure}} in the living room.",
+    "Bluey and Bingo bring a {{blanket}} outside and use it to make a little {{tent}}. They put a few cushions on the floor and decide that the room is now a forest.",
+    "Their dad gives them a small {{task}}: find a safe place for a toy animal. The children talk about where it should go and remember to {{listen}} to each other.",
+    "Their mum joins the {{game}} and asks what the animal needs. The children answer with food, a bed, and a friendly visitor.",
+    "Bluey becomes the {{shopkeeper}}, while Bingo acts as a {{customer}}. They take turns asking questions and choosing pretend food from a little basket.",
+    "The family laughs when the rules change. They learn to {{share}} the basket and give every {{toy}} a turn in the story.",
+    "When the game ends, everyone helps put things away. Bluey and Bingo sit together for a small {{snack}} and plan what to play tomorrow.",
+    "Sometimes the girls change the rules in the middle of a game. Their parents follow along, and the family finds a new way to have fun.",
+    "At home, a chair can become a boat and a blanket can become a mountain. The best part is spending time together."
+  ],
+  "distractors": ["bridge", "cloud", "market", "ticket"]
+}
