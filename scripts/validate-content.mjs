@@ -54,6 +54,7 @@ for (const file of files) {
   if (
     typeof exercise.id !== "string" ||
     (exercise.topicId !== undefined && typeof exercise.topicId !== "string") ||
+    (exercise.reviewed !== undefined && typeof exercise.reviewed !== "boolean") ||
     typeof exercise.level !== "string" ||
     typeof exercise.category !== "string" ||
     typeof exercise.title !== "string" ||
@@ -178,6 +179,9 @@ for (const file of files) {
 }
 
 const exercisesByTopic = new Map();
+const unreviewedCount = exercises.filter(
+  (exercise) => exercise.reviewed !== true,
+).length;
 for (const exercise of exercises) {
   if (!exercise.topicId) {
     continue;
@@ -215,6 +219,8 @@ for (const [topicId, topicExercises] of exercisesByTopic) {
     );
   }
 }
+
+warnings.unshift(`${unreviewedCount} história(s) ainda não revisada(s).`);
 
 if (warnings.length > 0) {
   console.warn(`Avisos de conteúdo:\n- ${warnings.join("\n- ")}`);

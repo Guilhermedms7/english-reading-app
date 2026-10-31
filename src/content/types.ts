@@ -12,6 +12,7 @@ export type CategoryId =
 export type Exercise = {
   id: string;
   topicId?: string;
+  reviewed?: boolean;
   level: Level;
   category: CategoryId;
   title: string;

@@ -50,13 +50,13 @@ Abra no navegador o endereço informado pelo Vite, normalmente `http://localhost
 ```sh
 npm test
 npm run validate:content
-npm run review:content -- all
+npm run review:content -- all --batch 4 --out content-review/
 npm run build
 ```
 
 - `npm test` executa os testes unitários com Vitest e Testing Library.
 - `npm run validate:content` verifica a estrutura dos exercícios JSON.
-- `npm run review:content -- <id|all>` imprime em Markdown as lacunas, frases, respostas e o banco de palavras de um exercício ou de todo o catálogo para revisão editorial.
+- `npm run review:content -- <id|all>` imprime a revisão em Markdown; com `all --batch 4 --out content-review/`, gera arquivos de lote e um índice nesse diretório.
 - `npm run build` executa a verificação de tipos TypeScript e cria o site estático em `dist/`.
 - `npm run test:watch` mantém os testes em execução durante o desenvolvimento.
 
@@ -101,6 +101,7 @@ scripts/            Validação e revisão de conteúdo
    ```json
    {
      "id": "minecraft-a2",
+     "reviewed": false,
      "level": "A2",
      "category": "games",
      "title": "Minecraft",
@@ -118,7 +119,7 @@ scripts/            Validação e revisão de conteúdo
 5. Meta de lacunas por nível: **A1–A2: 12–13**; **B1: 12–14**; **B2–C2: 14–16**. Distribua as lacunas pelo texto (no máximo 2 parágrafos seguidos sem lacuna). Inclua pelo menos **6 distratores** plausíveis (near-misses da mesma classe gramatical ou campo semântico). Distratores não podem se repetir nem ser iguais a uma resposta.
 6. Calibre a linguagem ao CEFR do exercício: A2 concreto e frases curtas; B1 com conectores e inferência leve; B2 com causa/efeito e vocabulário mais abstrato; C1 com subtexto, ambiguidade e sintaxe mais elaborada.
 7. Execute `npm run validate:content`.
-8. Revise as lacunas com `npm run review:content -- <id>` ou `npm run review:content -- all`.
+8. Gere os lotes de revisão com `npm run review:content -- all --batch 4 --out content-review/` e consulte `content-review/LEIAME.md`. Cada exercício pode ser marcado com `"reviewed": true` depois da revisão editorial.
 
 ### Checklist de revisão de conteúdo
 
@@ -126,7 +127,7 @@ scripts/            Validação e revisão de conteúdo
 - [ ] Nenhum distrator cabe em nenhuma lacuna.
 - [ ] O texto está adequado ao nível CEFR indicado.
 - [ ] Respostas e distratores não se repetem; distratores não são respostas.
-- [ ] Revise a saída de `npm run review:content -- <id|all>`; a ferramenta apenas lista o material e não avalia a ambiguidade.
+- [ ] Revise a saída de `npm run review:content -- <id|all>`; a ferramenta apenas organiza o material e não avalia a ambiguidade.
 
 ## Níveis CEFR do catálogo
 
