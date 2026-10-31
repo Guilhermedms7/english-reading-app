@@ -13,6 +13,8 @@ export const ptBR = {
     return status === "wrong" ? "Resposta incorreta." : "";
   },
   checkAnswers: "Verificar respostas",
+  missingAnswers: (count: number) =>
+    `Faltam ${count} ${count === 1 ? "lacuna" : "lacunas"}`,
   completed: "Concluído",
   continueStory: "Continuar →",
   continueHeading: "Em andamento",
@@ -21,8 +23,23 @@ export const ptBR = {
   exerciseProgress: "Progresso da história",
   exerciseMode: "Modo do exercício",
   fillInstructions: "Preencha as lacunas usando pistas do contexto",
+  practiceProgress: (correct: number, total: number) =>
+    `${correct} de ${total} corretas`,
+  practiceSuccess: (correct: number, total: number, errors: number) =>
+    `${correct} de ${total} · ${errors} ${errors === 1 ? "erro" : "erros"}`,
+  testSuccess: (correct: number, total: number) =>
+    `${correct} de ${total}`,
+  modeSwitchConfirmation: "Trocar de modo reinicia o exercício",
+  resetAnswers: "Resetar lacunas",
+  resetAnswersConfirmation:
+    "Resetar as lacunas desta história? Suas respostas e conclusão serão apagadas.",
+  testProgress: (answered: number, total: number) =>
+    `${answered} de ${total} respondidas`,
   filtersCategory: "Categoria",
   filtersLevel: "Nível",
+  searchLabel: "Buscar histórias",
+  searchPlaceholder: "Buscar por título, resumo ou tag",
+  clearFilters: "Limpar filtros",
   homeHeading: "Histórias para praticar inglês",
   new: "Novo",
   nextStory: "Próxima história",
@@ -54,7 +71,7 @@ export const ptBR = {
     movies: "Filmes",
     "real-world": "Mundo real",
   },
-  minutes: (minutes: number) => `~${minutes} min`,
   successMessage: "Parabéns! Você completou todas as respostas corretamente!",
+  allStoriesCompleted: "Você concluiu todas as histórias!",
   wordBankHeading: "Banco de palavras",
 } as const;

@@ -1,8 +1,8 @@
 # Prática de leitura em inglês
 
-Aplicação estática para praticar leitura em inglês com histórias de jogos, séries e filmes. Cada história tem seu próprio nível CEFR, categoria, resumo, duração estimada e exercício de preencher lacunas. A interface está em português do Brasil; textos dos exercícios estão em inglês.
+Aplicação estática para praticar leitura em inglês com histórias de jogos, séries e filmes. Cada história tem seu próprio nível CEFR, categoria, resumo e exercício de preencher lacunas. A interface está em português do Brasil; textos dos exercícios estão em inglês.
 
-O app oferece filtros de categoria e faixa de nível, modo prática com feedback imediato e modo teste com correção ao final. Respostas parciais, a última história aberta e as conclusões são salvas localmente no navegador.
+O app oferece filtros de categoria e faixa de nível, busca compartilhável por URL, modo Prática com feedback imediato e contagem de erros, e modo Teste sem feedback até que todas as respostas sejam verificadas. No Teste, respostas erradas podem ser corrigidas e verificadas novamente. A retomada mostra a história com resposta mais recente; respostas, data da última interação e conclusões são salvas localmente no navegador.
 
 ## Requisitos
 
@@ -50,11 +50,13 @@ Abra no navegador o endereço informado pelo Vite, normalmente `http://localhost
 ```sh
 npm test
 npm run validate:content
+npm run review:content -- all
 npm run build
 ```
 
 - `npm test` executa os testes unitários com Vitest e Testing Library.
 - `npm run validate:content` verifica a estrutura dos exercícios JSON.
+- `npm run review:content -- <id|all>` imprime em Markdown as lacunas, frases, respostas e o banco de palavras de um exercício ou de todo o catálogo para revisão editorial.
 - `npm run build` executa a verificação de tipos TypeScript e cria o site estático em `dist/`.
 - `npm run test:watch` mantém os testes em execução durante o desenvolvimento.
 
@@ -88,7 +90,7 @@ src/
   i18n/             Textos da interface em português
   pages/            Páginas e rotas
   styles/           Estilos globais e variáveis de tema
-scripts/            Validação de conteúdo
+scripts/            Validação e revisão de conteúdo
 ```
 
 ## Adicionar um exercício
@@ -103,19 +105,28 @@ scripts/            Validação de conteúdo
      "category": "games",
      "title": "Minecraft",
      "summary": "Sua primeira noite sobrevivendo",
-     "durationMinutes": 4,
      "instructions": "Fill the blanks using context clues",
      "paragraphs": [
        "Players explore a {{world}} made from simple blocks."
      ],
-     "distractors": ["garden", "window"]
+     "distractors": ["garden", "shelter", "window", "ladder", "tunnel", "signal"]
    }
    ```
 
-3. Use `{{resposta}}` no texto em inglês para marcar cada lacuna. O `id` deve ser único e terminar com o nível em minúsculas, como `minecraft-a2`. `topicId` é opcional e agrupa versões da mesma história em outros níveis.
-4. Escreva um texto de aproximadamente **220 a 330 palavras**, dividido em **6 a 10 parágrafos**, com uma ideia principal por parágrafo. Inclua entre **12 e 16 lacunas** distribuídas pelo texto e use uma categoria configurada em `CATEGORY_CONFIG`, em `src/content/types.ts`. Inclua o nome traduzido em `src/i18n/pt-BR.ts` e a categoria aceita pelo validador em `scripts/validate-content.mjs`. As categorias disponíveis são Jogos, Séries, Animes, Filmes e Mundo real. A categoria Mundo real pode reunir histórias sobre tecnologia, mídia, saúde e culturas; inclua esses temas no resumo do exercício.
-5. Distratores não podem se repetir nem ser iguais a uma resposta. Revise manualmente se cada palavra tem sentido no contexto.
-6. Execute `npm run validate:content`.
+3. Use `{{resposta}}` no texto em inglês para marcar cada lacuna (uma palavra; hífen ok). O `id` deve ser único e terminar com o nível em minúsculas, como `minecraft-a2`. `topicId` é opcional e agrupa versões da mesma história em outros níveis.
+4. Escreva um texto de aproximadamente **220 a 330 palavras**, dividido em **6 a 10 parágrafos**, com uma ideia principal por parágrafo. Use uma categoria configurada em `src/content/categories.ts`. As categorias disponíveis são Jogos, Séries, Animes, Filmes e Mundo real. A categoria Mundo real pode reunir histórias sobre tecnologia, mídia, saúde e culturas; use `tag` para indicar um tema específico, se útil.
+5. Meta de lacunas por nível: **A1–A2: 12–13**; **B1: 12–14**; **B2–C2: 14–16**. Distribua as lacunas pelo texto (no máximo 2 parágrafos seguidos sem lacuna). Inclua pelo menos **6 distratores** plausíveis (near-misses da mesma classe gramatical ou campo semântico). Distratores não podem se repetir nem ser iguais a uma resposta.
+6. Calibre a linguagem ao CEFR do exercício: A2 concreto e frases curtas; B1 com conectores e inferência leve; B2 com causa/efeito e vocabulário mais abstrato; C1 com subtexto, ambiguidade e sintaxe mais elaborada.
+7. Execute `npm run validate:content`.
+8. Revise as lacunas com `npm run review:content -- <id>` ou `npm run review:content -- all`.
+
+### Checklist de revisão de conteúdo
+
+- [ ] Cada lacuna tem uma única resposta possível no contexto.
+- [ ] Nenhum distrator cabe em nenhuma lacuna.
+- [ ] O texto está adequado ao nível CEFR indicado.
+- [ ] Respostas e distratores não se repetem; distratores não são respostas.
+- [ ] Revise a saída de `npm run review:content -- <id|all>`; a ferramenta apenas lista o material e não avalia a ambiguidade.
 
 ## Níveis CEFR do catálogo
 
@@ -128,7 +139,7 @@ Os níveis foram ajustados para refletir a dificuldade de leitura do texto — v
 
 Não há atualmente histórias classificadas como A1 ou C2. Ao adicionar conteúdo, use um nível que corresponda à linguagem efetivamente usada; a complexidade do assunto, por si só, não determina o nível. Esta alteração também migra automaticamente para os novos IDs as respostas, conclusões e links antigos.
 
-As rotas são `/` e `/historia/:id`; filtros compartilháveis usam `?nivel=A|B|C&categoria=<slug-da-categoria>` (por exemplo, `?categoria=animes` ou `?categoria=mundo-real`). O catálogo contém 30 histórias originais distribuídas em cinco categorias. O filtro Mundo real reúne os exercícios sobre tecnologia, mídia, saúde e culturas. O host de publicação deve servir `index.html` como fallback para essas rotas.
+As rotas são `/` e `/historia/:id`; filtros e busca compartilháveis usam `?nivel=A|B|C&categoria=<slug-da-categoria>&q=<texto>` (por exemplo, `?categoria=animes` ou `?categoria=mundo-real`). O catálogo contém 30 histórias originais distribuídas em cinco categorias. O filtro Mundo real reúne os exercícios sobre tecnologia, mídia, saúde e culturas. O host de publicação deve servir `index.html` como fallback para essas rotas.
 
 Os textos da interface ficam em `src/i18n/pt-BR.ts`. O progresso e as respostas são armazenados no `localStorage` do navegador; não há backend nem sincronização entre dispositivos.
 

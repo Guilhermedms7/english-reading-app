@@ -12,6 +12,24 @@ const errors = [];
 const exerciseIds = new Set();
 const levels = new Set(["A1", "A2", "B1", "B2", "C1", "C2"]);
 const categories = new Set(["games", "series", "anime", "movies", "real-world"]);
+const exercises = [];
+const warnings = [];
+const blankRangeByLevel = {
+  A1: { min: 12, max: 13 },
+  A2: { min: 12, max: 13 },
+  B1: { min: 12, max: 14 },
+  B2: { min: 14, max: 16 },
+  C1: { min: 14, max: 16 },
+  C2: { min: 14, max: 16 },
+};
+const minDistractorsByLevel = {
+  A1: 6,
+  A2: 6,
+  B1: 6,
+  B2: 6,
+  C1: 6,
+  C2: 6,
+};
 
 for (const file of files) {
   const filePath = resolve(exercisesDirectory, file);
@@ -39,8 +57,8 @@ for (const file of files) {
     typeof exercise.level !== "string" ||
     typeof exercise.category !== "string" ||
     typeof exercise.title !== "string" ||
+    (exercise.tag !== undefined && typeof exercise.tag !== "string") ||
     typeof exercise.summary !== "string" ||
-    typeof exercise.durationMinutes !== "number" ||
     !Array.isArray(exercise.paragraphs) ||
     !Array.isArray(exercise.distractors)
   ) {
@@ -58,11 +76,13 @@ for (const file of files) {
 
   if (
     !exercise.title.trim() ||
-    !exercise.summary.trim() ||
-    !Number.isInteger(exercise.durationMinutes) ||
-    exercise.durationMinutes < 1
+    !exercise.summary.trim()
   ) {
-    errors.push(`${file}: título, resumo e duração precisam ser válidos.`);
+    errors.push(`${file}: título e resumo precisam ser válidos.`);
+  }
+
+  if ("durationMinutes" in exercise) {
+    errors.push(`${file}: remova o campo obsoleto "durationMinutes".`);
   }
 
   if (
@@ -109,10 +129,15 @@ for (const file of files) {
     );
   }
 
-  if (answers.length < 12 || answers.length > 16) {
+  const blankRange = blankRangeByLevel[exercise.level] ?? { min: 12, max: 16 };
+  if (answers.length < blankRange.min || answers.length > blankRange.max) {
     errors.push(
-      `${file}: o exercício tem ${answers.length} lacunas; use entre 12 e 16.`,
+      `${file}: o exercício ${exercise.level} tem ${answers.length} lacunas; use entre ${blankRange.min} e ${blankRange.max}.`,
     );
+  }
+
+  if (answers.some((answer) => /\s/.test(answer))) {
+    errors.push(`${file}: lacunas devem ser de uma palavra (sem espaços).`);
   }
 
   const wordCount = exercise.paragraphs.reduce(
@@ -137,10 +162,62 @@ for (const file of files) {
     errors.push(`${file}: há distratores repetidos.`);
   }
 
+  const minDistractors = minDistractorsByLevel[exercise.level] ?? 6;
+  if (exercise.distractors.length < minDistractors) {
+    errors.push(
+      `${file}: o nível ${exercise.level} precisa de pelo menos ${minDistractors} distratores; encontrou ${exercise.distractors.length}.`,
+    );
+  }
+
   const answerSet = new Set(answers);
   if (exercise.distractors.some((word) => answerSet.has(word))) {
     errors.push(`${file}: um distrator também aparece como resposta.`);
   }
+
+  exercises.push({ ...exercise, sourceFile: file });
+}
+
+const exercisesByTopic = new Map();
+for (const exercise of exercises) {
+  if (!exercise.topicId) {
+    continue;
+  }
+
+  const topicExercises = exercisesByTopic.get(exercise.topicId) ?? [];
+  topicExercises.push(exercise);
+  exercisesByTopic.set(exercise.topicId, topicExercises);
+}
+
+for (const [topicId, topicExercises] of exercisesByTopic) {
+  const levelsInTopic = new Set();
+  const categoriesInTopic = new Set();
+  for (const exercise of topicExercises) {
+    if (levelsInTopic.has(exercise.level)) {
+      errors.push(
+        `${exercise.sourceFile}: topicId "${topicId}" tem mais de um exercício no nível ${exercise.level}.`,
+      );
+    }
+    if (
+      categoriesInTopic.size > 0 &&
+      !categoriesInTopic.has(exercise.category)
+    ) {
+      errors.push(
+        `${exercise.sourceFile}: topicId "${topicId}" usa categorias diferentes.`,
+      );
+    }
+    levelsInTopic.add(exercise.level);
+    categoriesInTopic.add(exercise.category);
+  }
+
+  if (topicExercises.length === 1) {
+    warnings.push(
+      `${topicExercises[0].sourceFile}: topicId "${topicId}" tem apenas um exercício.`,
+    );
+  }
+}
+
+if (warnings.length > 0) {
+  console.warn(`Avisos de conteúdo:\n- ${warnings.join("\n- ")}`);
 }
 
 if (errors.length > 0) {

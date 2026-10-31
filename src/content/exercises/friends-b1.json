@@ -4,18 +4,24 @@
   "category": "series",
   "title": "Friends",
   "summary": "Amigos dividem conversas e mudanças",
-  "durationMinutes": 5,
   "instructions": "Fill the blanks using context clues",
   "paragraphs": [
-    "Friends centers on a group of adults building their lives in New York. They meet after work to talk about new {{plans}}, everyday problems, and the people they care about.",
-    "A joke can make a difficult day feel lighter, but it does not always hide a person's {{worries}}. A quiet {{conversation}} often helps the group understand what is really going on.",
-    "Their routines change as people try new things. One friend may enjoy {{cooking}}, while another looks for more {{acting}} work or considers a different job.",
+    "Friends follows a group of adults building independent lives in New York. After work they meet to talk about new {{plans}}, awkward dates, and the people they care about most.",
+    "A joke can make a difficult day feel lighter, yet it does not always hide someone's {{worries}}. A quieter {{conversation}} often helps the group understand what is really happening.",
+    "Their routines keep changing as people try unfamiliar paths. One friend may enjoy {{cooking}} for the others, while another looks for more {{acting}} work or considers leaving a stable job.",
     "A visit to a local {{museum}} can become an excuse to spend time together. At home, someone may pick up a {{guitar}} and turn an ordinary evening into a small performance.",
-    "Starting a new {{career}} takes patience. Friends listen, offer practical advice, and sometimes use {{humor}} to make a nervous moment easier.",
-    "Not every plan will {{succeed}} the first time. A missed appointment or a misunderstanding can cause frustration, but the group learns to apologize and try again.",
-    "Over time, these small acts of support help the friends face unexpected {{change}}. They may disagree, but they continue to show up for one {{another}}.",
-    "Living in a busy city gives them plenty to talk about. A new apartment, a different schedule, or an awkward first date can become a story they share.",
-    "Their friendship is not perfect, and that is part of what makes it feel familiar. They learn from mistakes and make room for each other's differences."
+    "Starting a new {{career}} takes patience and repeated effort. Friends listen, offer practical advice, and sometimes use {{humor}} to make a nervous moment easier to face.",
+    "Not every plan will {{succeed}} the first time. A missed opportunity or a misunderstanding can cause frustration, but the group learns to apologize and try again.",
+    "Over time, these small acts of support help them face unexpected {{change}}. They may disagree strongly, yet they continue to show up for one {{another}}.",
+    "Living in a busy city gives them plenty to discuss. A new apartment, a different schedule, or an awkward first meeting can become a story they retell for years.",
+    "Their friendship is imperfect, and that honesty is part of its appeal. They learn from mistakes, protect one another's dignity, and leave room for {{difference}}."
   ],
-  "distractors": ["forest", "lesson", "pocket", "season"]
+  "distractors": [
+    "forest",
+    "lesson",
+    "pocket",
+    "season",
+    "ticket",
+    "window"
+  ]
 }

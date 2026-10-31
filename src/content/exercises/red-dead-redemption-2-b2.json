@@ -4,18 +4,26 @@
   "category": "games",
   "title": "Red Dead Redemption 2",
   "summary": "Uma comunidade enfrenta um mundo em mudança",
-  "durationMinutes": 9,
   "instructions": "Fill the blanks using context clues",
   "paragraphs": [
     "Set during a period of rapid change in the American West, Red Dead Redemption 2 examines the {{tension}} between personal loyalty and individual freedom. Its traveling group depends on cooperation, even as the world around them changes.",
-    "Old {{assumptions}} about safety and belonging often clash with new realities. The members of the group carry different memories, and a shared past does not always lead to agreement.",
+    "Old {{assumptions}} about safety and belonging often clash with new realities. The members of the group carry different memories, and a shared past does not always lead to {{agreement}}.",
     "The slow pace gives everyday choices room to {{accumulate}}. A quiet ride or a conversation at camp may seem small at first, but repeated moments make later decisions feel more {{consequential}}.",
     "Arthur's journal offers a private {{perspective}} on events. What he notices can differ from what another person remembers, reminding players that a story is shaped by the person telling it.",
     "Camp conversations reveal unspoken {{expectations}}. People rely on one another, yet they also want recognition and a sense of security as their familiar way of life becomes less certain.",
     "The group must {{negotiate}} scarce resources and decide when to {{withdraw}} from danger. As the frontier contracts, familiar routines become increasingly {{precarious}}.",
     "Loyalty is tested by competing {{priorities}}. Small acts of generosity can {{complicate}} simple judgments about {{morality}}, and the story asks what people owe one another when circumstances change.",
-    "The group responds to uncertainty in different ways. Some members defend old traditions, while others recognize that the same habits may no longer protect them.",
-    "Rather than explain every choice, the story lets consequences emerge over time. Players are left to decide which moments reveal character and which reveal circumstance."
+    "The group responds to uncertainty in different ways. Some members defend old traditions, while others recognize that the same habits may no longer {{protect}} them.",
+    "Rather than explain every choice, the story lets consequences emerge over time. Players are left to decide which moments reveal character and which reveal {{circumstance}}."
   ],
-  "distractors": ["careless", "cheerful", "immediate", "ordinary"]
+  "distractors": [
+    "careless",
+    "cheerful",
+    "immediate",
+    "ordinary",
+    "harmless",
+    "predictable",
+    "silence",
+    "weather"
+  ]
 }

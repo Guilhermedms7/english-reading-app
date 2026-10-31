@@ -4,7 +4,6 @@
   "category": "movies",
   "title": "Harry Potter",
   "summary": "Uma escola de magia e novas amizades",
-  "durationMinutes": 7,
   "instructions": "Fill the blanks using context clues",
   "paragraphs": [
     "The Harry Potter films follow a young wizard as he enters a hidden world of magic. At school, lessons and friendships help him understand an unfamiliar {{community}}.",
@@ -15,7 +14,14 @@
     "When the friends prepare for a difficult {{journey}}, they rely on {{courage}} and {{cooperation}}. Each person brings a different strength to the group.",
     "Magic can make the world exciting, but friendship matters in ordinary moments too. Honest words help the students build {{trust}} and face uncertainty together.",
     "The school brings together children with different families and experiences. They may disagree about what is fair, but working together helps them understand one another.",
-    "As the years pass, the characters become more responsible for their choices. Their world grows more complicated, yet the friendships they form remain important."
+    "As the years pass, the characters become more responsible for their {{choices}}. Their world grows more complicated, yet the friendships they form remain important."
   ],
-  "distractors": ["comfort", "distance", "silence", "weather"]
+  "distractors": [
+    "comfort",
+    "distance",
+    "silence",
+    "weather",
+    "garden",
+    "ticket"
+  ]
 }

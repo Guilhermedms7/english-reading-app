@@ -4,18 +4,26 @@
   "category": "movies",
   "title": "The Godfather",
   "summary": "Lealdade familiar e custo do poder",
-  "durationMinutes": 10,
   "instructions": "Fill the blanks using context clues",
   "paragraphs": [
-    "The Godfather explores the tension between family identity and the pursuit of power. Its measured scenes let gestures carry an unspoken {{subtext}}, while loyalty becomes entangled with {{obligation}}.",
-    "The family name creates a sense of {{belonging}}, but it also brings expectations that are difficult to refuse. Private affection and public responsibility often pull people in different directions.",
-    "As the central figure adapts to a criminal institution, personal {{ambition}} gradually changes how he sees his role. Decisions that once seemed temporary begin to shape a lasting identity.",
-    "A private {{meeting}} can alter the balance between two families. Every participant listens for what is said, but also for what is deliberately left out.",
-    "Michael studies each {{response}} before deciding how to {{proceed}}. A pause can reveal uncertainty, while a calm answer may hide a disagreement.",
-    "A trusted {{advisor}} offers a cautious {{recommendation}}. Even a public {{celebration}} can carry an undertone of {{unease}} when old conflicts remain unresolved.",
-    "The family's name carries both {{influence}} and a lasting {{burden}}. The story asks whether power can protect a family without changing the people who hold it.",
-    "The film's restrained style allows viewers to draw meaning from what remains unspoken. A formal meal can feel tense when the people at the table do not share the same aims.",
-    "Its central conflict is not simply about gaining authority. It is also about what a person gives up while trying to preserve a family and the identity attached to it."
+    "The Godfather examines how family loyalty becomes entangled with institutional power. Measured scenes allow gestures to carry unspoken {{subtext}}, while affection is repeatedly tested by {{obligation}}.",
+    "The family name offers protection and {{belonging}}, yet it also imposes expectations that are difficult to refuse. Private tenderness and public responsibility pull the same people in opposite directions.",
+    "As the central figure adapts to a criminal hierarchy, personal {{ambition}} reshapes his sense of duty. Choices that first appear temporary harden into a lasting identity he can no longer easily discard.",
+    "A private {{meeting}} can shift the balance between rival families. Participants listen not only to proposals, but to pauses, omissions, and the calculated warmth of a greeting.",
+    "Michael studies every {{response}} before deciding how to {{proceed}}. A calm reply may conceal disagreement, while hesitation can reveal a fear no one intends to name.",
+    "A trusted {{advisor}} offers a cautious {{recommendation}}, knowing that bad counsel can end careers or lives. Even a public {{celebration}} may carry an undertone of {{unease}} when older conflicts remain unresolved.",
+    "The family's reputation confers {{influence}}, but it also becomes a lasting {{burden}}. The narrative asks whether power can preserve a household without corroding the people who claim to defend it.",
+    "The film's restrained style invites viewers to infer meaning from what remains unspoken. A formal meal grows tense when those at the table no longer share the same aims or moral limits.",
+    "Its central conflict is therefore not merely the pursuit of authority. It is also an inquiry into {{complicity}}: what a person surrenders while trying to protect a name, a lineage, and the identity attached to both."
   ],
-  "distractors": ["amusement", "innocence", "openness", "uncertainty"]
+  "distractors": [
+    "amusement",
+    "innocence",
+    "openness",
+    "certainty",
+    "harmony",
+    "simplicity",
+    "decoration",
+    "spectacle"
+  ]
 }

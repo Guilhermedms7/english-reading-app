@@ -4,18 +4,26 @@
   "category": "movies",
   "title": "Interstellar",
   "summary": "Tempo, gravidade e sacrifício",
-  "durationMinutes": 10,
   "instructions": "Fill the blanks using context clues",
   "paragraphs": [
     "Interstellar combines a search for a habitable home with an intimate story about family. Its scientific ideas place human choices on a vast {{scale}}, while time and distance create a difficult {{separation}}.",
     "A changing climate threatens the family's {{harvest}}, and dust fills the {{air}}. Everyday work becomes harder as familiar ways of life begin to disappear.",
-    "A hidden {{facility}} offers a possible route beyond Earth. The people who gather there must compare evidence and decide whether an uncertain journey is worth the risk.",
+    "A hidden {{facility}} offers a possible route beyond Earth. The people who gather there must compare evidence and decide whether an uncertain journey is worth the {{risk}}.",
     "The crew studies a distant {{planet}} and measures the time between each {{signal}}. Scientific observations help them plan, but no calculation can remove every unknown.",
     "Cooper carries a small {{photo}} of his children. It reminds him that the people waiting at home have lives that continue to {{change}} while he is away.",
     "The crew must weigh immediate survival against a future they may never {{witness}}. Their exploration becomes an argument about {{responsibility}} to people they may never meet.",
     "Every choice involves a difficult {{promise}}. The film connects large questions about space and time with a familiar desire to protect the people one loves.",
-    "The journey makes distance feel both physical and emotional. Messages from home carry the weight of years, while the crew faces decisions in unfamiliar surroundings.",
-    "Scientific discovery offers possibility, not certainty. The characters must act with incomplete knowledge and accept that their choices will affect people far beyond themselves."
+    "The journey makes distance feel both physical and emotional. Messages from home carry the weight of years, while the crew faces decisions in unfamiliar {{surroundings}}.",
+    "Scientific discovery offers possibility, not certainty. The characters must act with incomplete knowledge and accept that their choices will {{affect}} people far beyond themselves."
   ],
-  "distractors": ["comfort", "equality", "habit", "certainty"]
+  "distractors": [
+    "comfort",
+    "equality",
+    "habit",
+    "certainty",
+    "silence",
+    "ordinary",
+    "festival",
+    "weather"
+  ]
 }

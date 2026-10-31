@@ -3,8 +3,8 @@
   "level": "B1",
   "category": "real-world",
   "title": "Building Balanced Meals",
-  "summary": "Saúde · variedade e escolhas na alimentação",
-  "durationMinutes": 8,
+  "tag": "Saúde",
+  "summary": "Variedade e escolhas na alimentação",
   "instructions": "Fill the blanks using context clues",
   "paragraphs": [
     "A balanced meal does not need to be complicated or expensive. It can include different foods that provide energy and support the body's daily {{needs}}. Familiar foods can still be {{nutritious}}.",
@@ -16,5 +16,14 @@
     "People have different needs, and some must avoid certain ingredients for health or religious reasons. Checking the {{ingredients}} can help them choose safely. Respecting those differences makes shared meals more {{welcoming}}.",
     "Eating well is not about choosing perfect food every time. A varied pattern, realistic portions, and attention to how the body feels can support long-term {{wellbeing}}."
   ],
-  "distractors": ["accident", "ceiling", "competition", "disappear", "empty", "mountain", "nervous", "ticket"]
+  "distractors": [
+    "accident",
+    "ceiling",
+    "competition",
+    "disappear",
+    "empty",
+    "mountain",
+    "nervous",
+    "ticket"
+  ]
 }

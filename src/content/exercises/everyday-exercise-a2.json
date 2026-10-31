@@ -3,8 +3,8 @@
   "level": "A2",
   "category": "real-world",
   "title": "Movement in Everyday Life",
-  "summary": "Saúde · movimento e atividade no dia a dia",
-  "durationMinutes": 7,
+  "tag": "Saúde",
+  "summary": "Movimento e atividade no dia a dia",
   "instructions": "Fill the blanks using context clues",
   "paragraphs": [
     "Exercise can be part of an ordinary day. Walking to a nearby shop or taking the stairs adds more {{movement}} to a person's routine. Gardening or housework can {{count}} too.",
@@ -16,5 +16,14 @@
     "There is no single activity that is right for everyone. People can choose movement that fits their health, schedule, and {{ability}}.",
     "Small habits can grow over time. A regular walk or a few minutes of stretching may help someone feel more {{active}} during the week. Even a short session can fit into a busy schedule."
   ],
-  "distractors": ["borrow", "careless", "cloud", "forget", "museum", "quietly", "shelf", "tomorrow"]
+  "distractors": [
+    "borrow",
+    "careless",
+    "cloud",
+    "forget",
+    "museum",
+    "quietly",
+    "shelf",
+    "tomorrow"
+  ]
 }

@@ -4,18 +4,26 @@
   "category": "series",
   "title": "Succession",
   "summary": "Poder, herança e disputas familiares",
-  "durationMinutes": 10,
   "instructions": "Fill the blanks using context clues",
   "paragraphs": [
     "Succession portrays a family whose corporate influence intensifies its private {{rivalries}}. Conversation functions as a contest: praise can be strategic, and silence may carry an implicit threat.",
-    "The characters' polished language repeatedly {{obscures}} their motives. Status gives them access to power, but it can also become a form of confinement that limits what they can admit.",
-    "A boardroom proposal can quickly become a test of allegiance. Family members {{rehearse}} sincerity while calculating how much {{leverage}} they have over one another.",
-    "A carefully timed {{concession}} may prevent a short-term defeat, yet deepen a longer {{resentment}}. Winning one argument does not necessarily restore trust.",
+    "The characters' polished language repeatedly {{obscures}} their motives. Status grants access to power, but it can also become a form of confinement that limits what they dare to admit.",
+    "A boardroom proposal quickly turns into a test of allegiance. Family members {{rehearse}} sincerity while calculating how much {{leverage}} they hold over one another.",
+    "A carefully timed {{concession}} may prevent a short-term defeat, yet deepen a longer {{resentment}}. Winning one argument rarely restores trust once it has been spent as currency.",
     "Even a public {{endorsement}} can sound deliberately {{ambiguous}}. A listener must {{infer}} the real intention from timing, tone, and what the speaker leaves unsaid.",
-    "The family tries to treat private {{feelings}} as business problems. Yet grief, pride, and insecurity keep returning to conversations that are supposed to be practical.",
+    "The family tries to treat private {{feelings}} as manageable business problems. Grief, pride, and insecurity keep returning to conversations that are supposed to remain practical.",
     "Power changes the meaning of ordinary {{gestures}}. A promise may sound like a warning, and a friendly invitation may conceal a demand for loyalty.",
-    "The corporate {{setting}} raises the stakes, but family history gives each disagreement its emotional weight. Business language offers a mask for feelings no one wants to name.",
-    "Viewers must read {{pauses}} and reactions as carefully as the spoken words. The result is a portrait of people who can command a room yet struggle to speak honestly."
+    "The corporate {{setting}} raises the stakes, but family history gives each disagreement its emotional weight. Business language offers a mask for needs no one wants to name.",
+    "Viewers must read {{pauses}} and reactions as carefully as spoken lines. The result is a portrait of people who can command a room yet struggle to speak with genuine {{honesty}}."
   ],
-  "distractors": ["carelessness", "equality", "openness", "simplicity"]
+  "distractors": [
+    "carelessness",
+    "equality",
+    "openness",
+    "simplicity",
+    "harmony",
+    "innocence",
+    "certainty",
+    "decoration"
+  ]
 }

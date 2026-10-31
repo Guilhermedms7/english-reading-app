@@ -3,18 +3,26 @@
   "level": "B1",
   "category": "real-world",
   "title": "The Many Cultures of China",
-  "summary": "Culturas · diversidade regional na China",
-  "durationMinutes": 8,
+  "summary": "Mundo real · regiões, comida e mudança",
   "instructions": "Fill the blanks using context clues",
   "paragraphs": [
-    "China is a large country with many regions, languages, and local histories. Its people do not share one identical {{experience}}, and daily life can differ greatly from place to place. Communities also speak different {{languages}}.",
-    "Major cities such as Beijing and Shanghai have busy streets and modern transport. Smaller towns and rural areas may have different {{rhythms}} and local needs. Jobs and {{transport}} shape daily routines.",
-    "Food is one way to notice regional differences. Ingredients and cooking styles change across the country, so a single dish cannot describe all Chinese {{cuisine}}. A local {{menu}} may surprise visitors.",
-    "The country has many holidays and family traditions. Lunar New Year is widely celebrated, but the way people mark the occasion can vary between {{communities}}.",
-    "Mandarin is the official language, while many other languages and dialects are spoken. A person's accent or vocabulary may reflect their {{region}} and family background.",
-    "China's history includes ancient inventions, changing governments, and new technologies. Understanding the present often means considering how the {{past}} continues to shape people's lives. New ideas can {{combine}} with older practices.",
-    "Books, films, and travel stories can introduce new perspectives, but they always show only part of a large society. Good questions help readers avoid {{assumptions}}.",
-    "Learning about China takes curiosity and care. Recognizing regional variety makes it easier to see individuals as people with different {{identities}}, not as examples of one stereotype."
+    "China is too large for one simple {{description}}. A traveler moving between regions soon notices that language, food, and daily {{rhythm}} can change within a short journey.",
+    "Major cities feel fast and crowded, with busy {{transport}} systems and long workdays. In smaller towns, family shops and local markets still guide much of the week.",
+    "Many communities keep their own festivals, crafts, and stories. These local {{traditions}} sit beside national {{holidays}} that almost everyone recognizes.",
+    "Cuisine is one of the clearest signs of difference. A spicy {{menu}} in one province may surprise visitors who expected milder flavors from another {{region}}.",
+    "Shared meals remain an important social {{habit}}. People often order several dishes for the table so everyone can taste more than one style of cooking.",
+    "History is visible in temples, museums, and old neighborhoods, but modern life keeps reshaping those spaces. New buildings and older streets can stand side by {{side}}.",
+    "Young people mix global trends with local preferences. Music, fashion, and online culture create fresh forms of {{expression}} without erasing older customs.",
+    "Visitors understand more when they avoid quick {{assumptions}}. Asking where a custom comes from is usually more helpful than treating the whole country as identical.",
+    "The country's cultural map is therefore plural. Regional pride, shared history, and rapid change all {{combine}} in the way people live today, creating many overlapping {{identities}}."
   ],
-  "distractors": ["careless", "celebrate", "empty", "forget", "immediately", "nervous", "quietly", "victory"]
+  "distractors": [
+    "airport",
+    "desert",
+    "forest",
+    "passport",
+    "stadium",
+    "ticket",
+    "weather"
+  ]
 }

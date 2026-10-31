@@ -4,18 +4,26 @@
   "category": "series",
   "title": "Black Mirror",
   "summary": "Tecnologia e sociedade em histórias independentes",
-  "durationMinutes": 10,
   "instructions": "Fill the blanks using context clues",
   "paragraphs": [
     "Black Mirror uses standalone stories to examine the social {{trade-offs}} of emerging technology. Rather than present devices as purely good or bad, each story places them within familiar relationships and institutions.",
-    "A new tool may make one task easier while changing what people expect from one another. Convenience can {{reinforce}} existing habits, even when those habits deserve closer attention.",
+    "A new tool may make one task easier while changing what people expect from one another. Convenience can {{reinforce}} existing habits, even when those habits deserve closer {{attention}}.",
     "An apparently small design choice may produce {{unintended}} and far-reaching {{consequences}}. The effect often becomes visible only after a character has relied on the technology for a long time.",
     "Someone may {{surrender}} privacy for convenience, then discover that each choice has been {{recorded}}. The record can offer useful information, but it can also become a source of pressure.",
     "Public approval becomes a form of {{currency}}. Personal data may be {{weaponized}} when institutions decide who deserves access, attention, or a second chance.",
     "An unsettling {{reversal}} reveals what the audience has taken for {{granted}}. The story shifts the meaning of an earlier choice without offering an easy solution.",
     "These imagined futures invite viewers to {{question}} whether progress can be {{ethical}}. They also ask who should be responsible when a system affects people in ways its creators did not foresee.",
-    "The technology is rarely presented in isolation. Its meaning comes from the rules around it, the incentives that support it, and the people who are unable to opt out.",
-    "By ending on uncertainty, a story can leave viewers considering their own habits. The imagined future feels unsettling because its central choices often resemble choices made today."
+    "The technology is rarely presented in isolation. Its meaning comes from the rules around it, the incentives that support it, and the people who are unable to {{refuse}} it.",
+    "By ending on uncertainty, a story can leave viewers considering their own {{habits}}. The imagined future feels unsettling because its central choices often resemble decisions made today."
   ],
-  "distractors": ["careful", "distant", "harmless", "predictable"]
+  "distractors": [
+    "careful",
+    "distant",
+    "harmless",
+    "predictable",
+    "cheerful",
+    "ordinary",
+    "passive",
+    "temporary"
+  ]
 }

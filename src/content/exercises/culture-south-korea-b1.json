@@ -4,17 +4,25 @@
   "category": "real-world",
   "title": "Culture and Change in South Korea",
   "summary": "Culturas · tradições e mudanças na Coreia do Sul",
-  "durationMinutes": 8,
   "instructions": "Fill the blanks using context clues",
   "paragraphs": [
     "South Korea has a rich history and a fast-changing modern society. Seoul is a major {{city}}, but life across the country includes many different communities. Each region has its own local {{character}}.",
     "Family meals and shared celebrations can be important occasions. Some customs are connected to respect for older people, though each family may follow them in its own {{way}}. A polite greeting can show {{respect}}.",
     "Korean food includes dishes with different flavors and ingredients. Kimchi is widely known, but it is only one part of a much broader food {{culture}}. Home recipes reflect family {{preferences}}.",
-    "Music, film, television, and online creators from South Korea reach audiences around the world. Their success is often called a cultural {{wave}}, but artists and styles are not all the same.",
+    "Music, film, television, and online creators from South Korea reach audiences around the world. Their success is often called a cultural {{wave}}, but artists and styles are not all the same. Creators still make distinct {{decisions}} about tone and theme.",
     "The Korean language has its own writing system, Hangul. Learning a few greetings can help visitors show {{interest}} and communicate politely.",
     "Modern trends exist alongside older customs. Young people may use global technology while also taking part in local holidays and family {{traditions}}.",
     "A visitor should remember that media cannot show every part of a country. One popular show or song does not represent the {{experience}} of all Korean people. Local interests remain {{varied}}.",
     "South Korea continues to change through travel, new ideas, and conversations between generations. Its culture is not fixed; it reflects both shared history and individual {{choices}}."
   ],
-  "distractors": ["careless", "ceiling", "empty", "festival", "forget", "mountain", "ordinary", "ticket"]
+  "distractors": [
+    "careless",
+    "ceiling",
+    "empty",
+    "festival",
+    "forget",
+    "mountain",
+    "ordinary",
+    "ticket"
+  ]
 }

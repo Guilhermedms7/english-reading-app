@@ -4,7 +4,6 @@
   "category": "series",
   "title": "Bluey",
   "summary": "Brincadeiras que transformam o dia",
-  "durationMinutes": 4,
   "instructions": "Fill the blanks using context clues",
   "paragraphs": [
     "Bluey is a young dog who likes to {{play}} with her family. On an ordinary afternoon, a simple idea can become a new {{adventure}} in the living room.",
@@ -17,5 +16,12 @@
     "Sometimes the girls change the rules in the middle of a game. Their parents follow along, and the family finds a new way to have fun.",
     "At home, a chair can become a boat and a blanket can become a mountain. The best part is spending time together."
   ],
-  "distractors": ["bridge", "cloud", "market", "ticket"]
+  "distractors": [
+    "bridge",
+    "cloud",
+    "market",
+    "ticket",
+    "tunnel",
+    "wallet"
+  ]
 }

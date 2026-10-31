@@ -3,18 +3,28 @@
   "level": "B2",
   "category": "real-world",
   "title": "Brain Rot and Digital Habits",
-  "summary": "Tecnologia · atenção e consumo de conteúdo",
-  "durationMinutes": 8,
+  "summary": "Mundo real · atenção e hábitos online",
   "instructions": "Fill the blanks using context clues",
   "paragraphs": [
-    "The phrase {{brain rot}} is often used online to describe the feeling of spending too much time with shallow or repetitive content. It is an informal expression, not a medical {{diagnosis}}.",
-    "Short videos and endless feeds make it easy to keep {{scrolling}}. Each new post appears quickly, so a person may continue watching without making a clear {{choice}}.",
-    "This kind of content is not automatically harmful. A funny clip can help someone relax, but constant {{distraction}} may make longer tasks feel less {{appealing}}.",
-    "People sometimes notice that they reach for a phone whenever a quiet moment appears. This habit can {{interrupt}} reading, conversation, or time spent thinking without a screen.",
-    "Recommendation systems learn from what users watch and share. Their suggestions can be {{useful}}, yet they may also keep people inside a narrow {{pattern}} of similar posts.",
-    "A practical response is not to blame individuals for every design choice. Instead, users can set a {{limit}}, turn off some alerts, or keep the phone away during focused work.",
-    "Taking a short break can create space to decide what deserves attention. Reading, walking, or talking with a friend offers a different kind of {{stimulation}} and can restore a sense of {{balance}}.",
-    "Digital habits vary from person to person. The goal is not to reject entertainment, but to notice when a feed controls the time and focus someone wanted to {{protect}}."
+    "The phrase \"brain rot\" is often used casually, yet it points to a serious concern about attention. Endless {{scrolling}} can leave people tired even when they have done little purposeful work.",
+    "Short videos and rapid updates are designed to feel urgently {{appealing}}. Each clip promises a quick reward, so the next one appears before the previous thought has settled.",
+    "This pattern is not only a personal weakness. Platforms compete for time by removing friction and amplifying {{distraction}}, which makes deliberate focus harder to maintain.",
+    "People may open an app for a practical reason and then lose track of their original {{intention}}. Minutes disappear while the feed continues to offer mild, continuous {{stimulation}}.",
+    "Over time, fragmented attention can weaken deeper reading and sustained problem-solving. A mind trained to expect constant novelty may find quieter tasks unusually {{demanding}}.",
+    "Some users try to regain {{control}} by setting {{limits}}, silencing notifications, or scheduling phone-free hours. These tactics work best when they become habits rather than rare exceptions.",
+    "Useful technology still matters. The issue is not every screen, but an unchecked {{pattern}} in which entertainment replaces rest, conversation, and concentrated effort.",
+    "Critical awareness helps. When people notice how design choices shape their {{behavior}}, they can {{interrupt}} automatic use and choose tools more carefully.",
+    "Protecting attention is therefore a form of self-respect. Balancing connection with recovery allows digital life to remain {{useful}} without quietly exhausting the capacity to {{think}}.",
+    "In that sense, healthier habits are less about rejecting technology and more about restoring {{choice}} over when and why a screen deserves someone's time."
   ],
-  "distractors": ["accident", "ancient", "celebration", "confusion", "demand", "equipment", "festival", "permission"]
+  "distractors": [
+    "diagnosis",
+    "festival",
+    "harmless",
+    "ordinary",
+    "passive",
+    "predictable",
+    "stadium",
+    "weather"
+  ]
 }

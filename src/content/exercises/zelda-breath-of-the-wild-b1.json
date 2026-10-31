@@ -4,7 +4,6 @@
   "category": "games",
   "title": "The Legend of Zelda: Breath of the Wild",
   "summary": "Explore uma terra guiado pela curiosidade",
-  "durationMinutes": 6,
   "instructions": "Fill the blanks using context clues",
   "paragraphs": [
     "In Breath of the Wild, the landscape invites players to travel at their own {{pace}}. A path may lead to a lake, a hill, or an unexpected view, and there is often more than one way forward.",
@@ -15,7 +14,14 @@
     "Travelers cross a wooden {{bridge}} or climb a rocky {{mountain}} to reach a new area. Each choice changes what they can see and which paths are available.",
     "The weather can grow {{cold}} as the day changes. Checking supplies and making a simple {{plan}} helps the traveler continue without rushing.",
     "A small discovery can change the direction of a whole afternoon. The player may leave the main road to investigate a sound, a shape, or a distant light.",
-    "The world feels open because progress is not measured only by reaching a final place. It also comes from noticing how the landscape connects."
+    "The world feels open because progress is not measured only by reaching a final place. It also comes from noticing how the landscape {{connects}}."
   ],
-  "distractors": ["argument", "celebration", "machine", "receipt"]
+  "distractors": [
+    "argument",
+    "celebration",
+    "machine",
+    "receipt",
+    "silence",
+    "ticket"
+  ]
 }

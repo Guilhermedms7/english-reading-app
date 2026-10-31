@@ -4,7 +4,6 @@
   "category": "series",
   "title": "The Office",
   "summary": "Humor e rotina em um escritório",
-  "durationMinutes": 8,
   "instructions": "Fill the blanks using context clues",
   "paragraphs": [
     "The Office turns routine workplace events into a study of awkward {{interaction}}. Its mock-documentary style lets viewers notice reactions that characters would rather {{conceal}}.",
@@ -15,7 +14,14 @@
     "Quiet {{cooperation}} sometimes matters more than a loud {{speech}}. Colleagues share information, solve small problems, and help each other finish the day's work.",
     "A simple {{apology}} can ease the tension after an awkward moment. The office remains imperfect, but its routines give the characters many chances to understand one another.",
     "The camera often stays on a character after a conversation ends. A look toward the lens can say what a polite reply cannot, adding another layer to the joke.",
-    "Beneath the comedy, the workplace is a community of people trying to get through the week. Their small acts of patience make the ordinary setting feel recognizable."
+    "Beneath the comedy, the workplace is a community of people trying to get through the week. Their small acts of {{patience}} make the ordinary setting feel recognizable."
   ],
-  "distractors": ["admire", "decorate", "discover", "repair"]
+  "distractors": [
+    "admire",
+    "decorate",
+    "discover",
+    "repair",
+    "celebrate",
+    "ignore"
+  ]
 }

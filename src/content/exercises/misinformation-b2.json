@@ -4,7 +4,6 @@
   "category": "real-world",
   "title": "Fake News and Online Claims",
   "summary": "Mídia · checagem de notícias e imagens",
-  "durationMinutes": 8,
   "instructions": "Fill the blanks using context clues",
   "paragraphs": [
     "A dramatic post can spread before readers have time to check it. Some people share a claim because it causes {{anger}} or fear, while others simply want to warn their friends.",
@@ -14,7 +13,16 @@
     "Readers can compare the claim with independent reporting or an official statement. Reports from more than one newsroom may help {{confirm}} a detail. Checking the publication date also helps, because an old image can be presented as a {{recent}} event.",
     "Images and videos can be edited, taken from another place, or shown without context. A reverse image search may reveal where a picture first {{appeared}}.",
     "When evidence is limited, it is reasonable to wait. Saying that a detail is {{unverified}} is more honest than repeating it as a fact.",
-    "Careful checking takes time, but it can reduce the spread of harmful rumors. A responsible reader asks who benefits from a claim and what evidence would {{support}} it. Urgent {{language}} is a reason to pause, not proof that a story is true."
+    "Careful checking takes time, but it can reduce the spread of harmful {{rumors}}. A responsible reader asks who benefits from a claim and what evidence would {{support}} it. Urgent {{language}} is a reason to {{pause}}, not proof that a story is true."
   ],
-  "distractors": ["adventure", "comfortable", "customer", "decorate", "distant", "expensive", "patient", "victory"]
+  "distractors": [
+    "adventure",
+    "comfortable",
+    "customer",
+    "decorate",
+    "distant",
+    "expensive",
+    "patient",
+    "victory"
+  ]
 }

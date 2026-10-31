@@ -4,18 +4,26 @@
   "category": "movies",
   "title": "Jurassic Park",
   "summary": "Ciência e limites em um parque extraordinário",
-  "durationMinutes": 8,
   "instructions": "Fill the blanks using context clues",
   "paragraphs": [
     "Jurassic Park imagines a theme park built around a scientific {{breakthrough}}. Its creators believe that careful research can turn an extraordinary idea into a place for visitors.",
-    "They assume that technical skill can {{control}} every risk, but living systems are difficult to predict. A plan may look reliable until weather, behavior, or equipment changes.",
+    "They assume that technical skill can {{control}} every risk, but living systems are difficult to predict. A plan may look reliable until weather, behavior, or equipment {{changes}}.",
     "Visitors enter a {{vehicle}} and watch a herd move across a green {{field}}. The landscape seems peaceful, and the tour follows a carefully prepared route.",
-    "A sudden storm reduces {{visibility}} and interrupts the schedule. The staff must respond quickly while visitors wait for clear instructions.",
+    "A sudden storm reduces {{visibility}} and interrupts the schedule. The staff must respond quickly while visitors wait for clear {{instructions}}.",
     "The team tries to restore an electric {{fence}} and protect each {{guest}}. Small tasks become more difficult when communication is interrupted.",
     "When safeguards fail, the visitors must {{reconsider}} their confidence and respond to an increasingly {{unstable}} situation. A confident plan is not the same as a guaranteed outcome.",
     "The incident shows that {{planning}} cannot replace constant {{attention}} when conditions {{change}}. Responsible science requires people to prepare for uncertainty, not ignore it.",
     "The visitors depend on staff members who understand both the system and its limits. Clear communication becomes essential when there is no time to explain every detail.",
-    "The park's promise of a perfect experience gives way to a harder lesson: a remarkable achievement still needs careful oversight and respect for the natural world."
+    "The park's promise of a perfect experience gives way to a harder lesson: a remarkable achievement still needs careful oversight and {{respect}} for the natural world."
   ],
-  "distractors": ["carefree", "distant", "harmless", "ordinary"]
+  "distractors": [
+    "carefree",
+    "distant",
+    "harmless",
+    "ordinary",
+    "cheerful",
+    "passive",
+    "silence",
+    "weather"
+  ]
 }

@@ -2,15 +2,12 @@ export const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"] as const;
 
 export type Level = (typeof LEVELS)[number];
 
-export const CATEGORY_CONFIG = [
-  { id: "games", slug: "jogos", icon: "🎮" },
-  { id: "series", slug: "series", icon: "📺" },
-  { id: "anime", slug: "animes", icon: "🎌" },
-  { id: "movies", slug: "filmes", icon: "▣" },
-  { id: "real-world", slug: "mundo-real", icon: "🌍" },
-] as const;
-
-export type CategoryId = (typeof CATEGORY_CONFIG)[number]["id"];
+export type CategoryId =
+  | "games"
+  | "series"
+  | "anime"
+  | "movies"
+  | "real-world";
 
 export type Exercise = {
   id: string;
@@ -18,8 +15,8 @@ export type Exercise = {
   level: Level;
   category: CategoryId;
   title: string;
+  tag?: string;
   summary: string;
-  durationMinutes: number;
   instructions: string;
   paragraphs: string[];
   distractors: string[];
